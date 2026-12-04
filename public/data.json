@@ -1,13 +1,8 @@
 {
-  "generatedAt": "2026-12-04T07:35:42.040Z",
+  "generatedAt": "2026-12-04T20:26:24.380Z",
   "sourceCount": 5,
-  "itemCount": 45,
-  "errors": [
-    {
-      "source": "arXiv astro-ph (new submissions)",
-      "message": "Request timed out after 15000ms"
-    }
-  ],
+  "itemCount": 70,
+  "errors": [],
   "apod": {
     "date": "2026-11-30",
     "explanation": "Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't occur until 2042. Taken from Dhaka, Bangladesh, last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's iconic blue glow. The full Moon captured, known in some cultures as a Beaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon.Tomorrow's picture: open space\t\t\t\t\t\t",
@@ -19,160 +14,6 @@
   },
   "items": [
     {
-      "id": "43b6e2ee2e57",
-      "agency": "exo",
-      "ra": 130.4102091,
-      "dec": 17.6399744,
-      "source": "NASA Exoplanet Archive",
-      "title": "EPIC 211822797 b — catalog entry updated",
-      "summary": "Orbits EPIC 211822797: discovered via Transit, 2016, 1.92x Earth radius, 4.35x Earth mass, 21.2-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/EPIC_211822797",
-      "publishedAt": "2026-12-04T07:35:08.057Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "19d3cfe2327f",
-      "agency": "exo",
-      "ra": 283.1137663,
-      "dec": 48.1312774,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-1040 b — catalog entry updated",
-      "summary": "Orbits Kepler-1040: discovered via Transit, 2016, 2.08x Earth radius, 4.98x Earth mass, 201.1-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1040",
-      "publishedAt": "2026-12-04T07:35:08.057Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "87220bac032c",
-      "agency": "exo",
-      "ra": 288.2341025,
-      "dec": 40.520897,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-150 c — catalog entry updated",
-      "summary": "Orbits Kepler-150: discovered via Transit, 2014, 3.69x Earth radius, 13.20x Earth mass, 7.4-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-150",
-      "publishedAt": "2026-12-04T07:35:08.057Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "bab3a9113aaa",
-      "agency": "exo",
-      "ra": 294.1378921,
-      "dec": 42.3704075,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-374 b — catalog entry updated",
-      "summary": "Orbits Kepler-374: discovered via Transit, 2014, 1.03x Earth radius, 1.08x Earth mass, 1.9-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-374",
-      "publishedAt": "2026-12-04T07:35:08.057Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "72917210c9de",
-      "agency": "exo",
-      "ra": 299.1275257,
-      "dec": 47.5938319,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-272 d — catalog entry updated",
-      "summary": "Orbits Kepler-272: discovered via Transit, 2014, 2.25x Earth radius, 5.69x Earth mass, 10.9-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-272",
-      "publishedAt": "2026-12-04T07:35:08.057Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "8a5fe98d28b0",
-      "agency": "exo",
-      "ra": 285.7515347,
-      "dec": 41.3356739,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-354 c — catalog entry updated",
-      "summary": "Orbits Kepler-354: discovered via Transit, 2014, 1.31x Earth radius, 2.27x Earth mass, 16.9-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-354",
-      "publishedAt": "2026-12-04T07:35:08.057Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "a53ac74e6880",
-      "agency": "exo",
-      "ra": 297.3159994,
-      "dec": 46.0232642,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-257 d — catalog entry updated",
-      "summary": "Orbits Kepler-257: discovered via Transit, 2014, 4.95x Earth radius, 21.70x Earth mass, 24.7-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-257",
-      "publishedAt": "2026-12-04T07:35:08.057Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "5a058a5c2549",
-      "agency": "exo",
-      "ra": 291.960662,
-      "dec": 42.4329567,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-343 b — catalog entry updated",
-      "summary": "Orbits Kepler-343: discovered via Transit, 2014, 2.41x Earth radius, 6.39x Earth mass, 9.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-343",
-      "publishedAt": "2026-12-04T07:35:08.057Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "27218b818f27",
-      "agency": "exo",
-      "ra": 281.3487514,
-      "dec": 44.2952525,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-322 b — catalog entry updated",
-      "summary": "Orbits Kepler-322: discovered via Transit, 2014, 1.01x Earth radius, 1.01x Earth mass, 1.7-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-322",
-      "publishedAt": "2026-12-04T07:35:08.057Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "764c88530310",
-      "agency": "exo",
-      "ra": 293.6369437,
-      "dec": 42.8248275,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-81 b — catalog entry updated",
-      "summary": "Orbits Kepler-81: discovered via Transit, 2012, 2.42x Earth radius, 17.20x Earth mass, 6.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-81",
-      "publishedAt": "2026-12-04T07:35:08.057Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "2a67f6aae864",
-      "agency": "exo",
-      "ra": 285.0033888,
-      "dec": -69.9450664,
-      "source": "NASA Exoplanet Archive",
-      "title": "HD 175167 b — catalog entry updated",
-      "summary": "Orbits HD 175167: discovered via Radial Velocity, 2009, 12.30x Earth radius, 4703.86x Earth mass, 1175.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_175167",
-      "publishedAt": "2026-12-04T07:35:08.057Z",
-      "tags": [
-        "Radial Velocity"
-      ]
-    },
-    {
       "id": "c0f8b0bba5a6",
       "agency": "exo",
       "ra": 249.6966397,
@@ -181,7 +22,7 @@
       "title": "TOI-1269 c — catalog entry updated",
       "summary": "Orbits TOI-1269: discovered via Transit, 2026, 2.23x Earth radius, 5.60x Earth mass, 9.2-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-1269",
-      "publishedAt": "2026-12-04T07:35:08.056Z",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
       "tags": [
         "Transit"
       ]
@@ -195,7 +36,7 @@
       "title": "TOI-1758 b — catalog entry updated",
       "summary": "Orbits TOI-1758: discovered via Transit, 2024, 3.62x Earth radius, 6.90x Earth mass, 20.7-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-1758",
-      "publishedAt": "2026-12-04T07:35:08.056Z",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
       "tags": [
         "Transit"
       ]
@@ -209,7 +50,7 @@
       "title": "Kepler-607 c — catalog entry updated",
       "summary": "Orbits Kepler-607: discovered via Transit, 2021, 2.76x Earth radius, 8.05x Earth mass, 39.7-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-607",
-      "publishedAt": "2026-12-04T07:35:08.056Z",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
       "tags": [
         "Transit"
       ]
@@ -223,9 +64,209 @@
       "title": "Kepler-583 b — catalog entry updated",
       "summary": "Orbits Kepler-583: discovered via Transit, 2016, 2.28x Earth radius, 5.82x Earth mass, 6.5-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-583",
-      "publishedAt": "2026-12-04T07:35:08.056Z",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
       "tags": [
         "Transit"
+      ]
+    },
+    {
+      "id": "43b6e2ee2e57",
+      "agency": "exo",
+      "ra": 130.4102091,
+      "dec": 17.6399744,
+      "source": "NASA Exoplanet Archive",
+      "title": "EPIC 211822797 b — catalog entry updated",
+      "summary": "Orbits EPIC 211822797: discovered via Transit, 2016, 1.92x Earth radius, 4.35x Earth mass, 21.2-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/EPIC_211822797",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "19d3cfe2327f",
+      "agency": "exo",
+      "ra": 283.1137663,
+      "dec": 48.1312774,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-1040 b — catalog entry updated",
+      "summary": "Orbits Kepler-1040: discovered via Transit, 2016, 2.08x Earth radius, 4.98x Earth mass, 201.1-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1040",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "87220bac032c",
+      "agency": "exo",
+      "ra": 288.2341025,
+      "dec": 40.520897,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-150 c — catalog entry updated",
+      "summary": "Orbits Kepler-150: discovered via Transit, 2014, 3.69x Earth radius, 13.20x Earth mass, 7.4-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-150",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "bab3a9113aaa",
+      "agency": "exo",
+      "ra": 294.1378921,
+      "dec": 42.3704075,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-374 b — catalog entry updated",
+      "summary": "Orbits Kepler-374: discovered via Transit, 2014, 1.03x Earth radius, 1.08x Earth mass, 1.9-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-374",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "72917210c9de",
+      "agency": "exo",
+      "ra": 299.1275257,
+      "dec": 47.5938319,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-272 d — catalog entry updated",
+      "summary": "Orbits Kepler-272: discovered via Transit, 2014, 2.25x Earth radius, 5.69x Earth mass, 10.9-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-272",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "8a5fe98d28b0",
+      "agency": "exo",
+      "ra": 285.7515347,
+      "dec": 41.3356739,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-354 c — catalog entry updated",
+      "summary": "Orbits Kepler-354: discovered via Transit, 2014, 1.31x Earth radius, 2.27x Earth mass, 16.9-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-354",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "a53ac74e6880",
+      "agency": "exo",
+      "ra": 297.3159994,
+      "dec": 46.0232642,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-257 d — catalog entry updated",
+      "summary": "Orbits Kepler-257: discovered via Transit, 2014, 4.95x Earth radius, 21.70x Earth mass, 24.7-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-257",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "5a058a5c2549",
+      "agency": "exo",
+      "ra": 291.960662,
+      "dec": 42.4329567,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-343 b — catalog entry updated",
+      "summary": "Orbits Kepler-343: discovered via Transit, 2014, 2.41x Earth radius, 6.39x Earth mass, 9.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-343",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "27218b818f27",
+      "agency": "exo",
+      "ra": 281.3487514,
+      "dec": 44.2952525,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-322 b — catalog entry updated",
+      "summary": "Orbits Kepler-322: discovered via Transit, 2014, 1.01x Earth radius, 1.01x Earth mass, 1.7-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-322",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "764c88530310",
+      "agency": "exo",
+      "ra": 293.6369437,
+      "dec": 42.8248275,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-81 b — catalog entry updated",
+      "summary": "Orbits Kepler-81: discovered via Transit, 2012, 2.42x Earth radius, 17.20x Earth mass, 6.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-81",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "2a67f6aae864",
+      "agency": "exo",
+      "ra": 285.0033888,
+      "dec": -69.9450664,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 175167 b — catalog entry updated",
+      "summary": "Orbits HD 175167: discovered via Radial Velocity, 2009, 12.30x Earth radius, 4703.86x Earth mass, 1175.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_175167",
+      "publishedAt": "2026-12-04T20:26:09.350Z",
+      "tags": [
+        "Radial Velocity"
+      ]
+    },
+    {
+      "id": "25eda718e260",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Artemis III Crew Inspects Orion",
+      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will c…",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "publishedAt": "2026-12-04T17:19:39.000Z",
+      "tags": [
+        "Andre Douglas",
+        "Artemis 3",
+        "Frank Rubio",
+        "Randolph J. Bresnik"
+      ]
+    },
+    {
+      "id": "ef122db100d7",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following a…",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "publishedAt": "2026-12-04T15:22:27.000Z",
+      "tags": [
+        "Moon Base",
+        "Missions",
+        "Opportunities For International Participants to Get Involved"
+      ]
+    },
+    {
+      "id": "a1bde53921bd",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successf…",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "publishedAt": "2026-12-04T15:01:22.000Z",
+      "tags": [
+        "Communicating and Navigating with Missions",
+        "Artemis",
+        "Artemis 2",
+        "Goddard Space Flight Center",
+        "Research and Technology Mission Directorate",
+        "Space Communications Technology"
       ]
     },
     {
@@ -284,6 +325,156 @@
       ]
     },
     {
+      "id": "85712e6b0568",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Gaia DR4 Reveals the Coplanarity of Giant-Planet Pairs",
+      "summary": "Planetary systems that formed in a common plane can become misaligned through planet-planet scattering, secular interactions, and other dynamical disruptions. Although compact systems of small planets are known to be coplanar in general, much less is known about the geometry of systems with multiple giant planets. Here…",
+      "url": "https://arxiv.org/abs/2612.06296v1",
+      "publishedAt": "2026-12-03T18:57:01.000Z",
+      "tags": []
+    },
+    {
+      "id": "9854c54d71ed",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Tracing baryons with kinematic Sunyaev-Zel'dovich effect and Fast Radio Bursts",
+      "summary": "Kinematic Sunyaev-Zel'dovich effect (kSZ) and dispersion measure (DM) of Fast Radio Bursts (FRBs) are direct probes of the electron density in the Universe. In this work, we study their complementarity in mapping the distribution of baryons via cross-correlations in real and Fourier spaces with Large Scale Structure su…",
+      "url": "https://arxiv.org/abs/2612.06282v1",
+      "publishedAt": "2026-12-03T18:54:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "b3ac220cbf17",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The blueprint of primeval galaxy assembly: strong UV line boosts tracing hard radiation fields unveiled in $z > 9$ JADES NIRCam galaxies",
+      "summary": "The first stars and black holes power extremely hard radiation fields, traceable through high ionisation emission lines in the ultraviolet. We conduct a photometric search for such signatures of massive star formation / AGN activity at $z > 9$, identified through subtle photometric boosts by high equivalent width UV li…",
+      "url": "https://arxiv.org/abs/2612.06269v1",
+      "publishedAt": "2026-12-03T18:50:06.000Z",
+      "tags": []
+    },
+    {
+      "id": "ac2edbfa2031",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The most metal-poor star cluster stream of the Sagittarius dwarf galaxy near the Sun",
+      "summary": "Context: Stellar streams from dissolved star clusters retain the chemistry and orbits of their progenitors and the galaxies that once hosted them. Aim: We confirm and characterise Vaigai (Stream #17), a nearby stream candidate identified by STREAMFINDER in Gaia DR3, and establish the nature and origin of its progenitor…",
+      "url": "https://arxiv.org/abs/2612.06268v1",
+      "publishedAt": "2026-12-03T18:50:04.000Z",
+      "tags": []
+    },
+    {
+      "id": "855b76acc3fb",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "CLS-Gaia. II. Mutual Inclinations of Giant Planets",
+      "summary": "Along with the masses, eccentricities, and orbital spacings of extrasolar planets, mutual inclinations between orbits are key architectural features of planetary systems. They encode the exchange of angular momentum between stars, disks, and planets, constraining dynamics such as long-range migration, planet-planet sca…",
+      "url": "https://arxiv.org/abs/2612.06266v1",
+      "publishedAt": "2026-12-03T18:49:20.000Z",
+      "tags": []
+    },
+    {
+      "id": "7e2b14f04cb9",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Neglecting mesoscale emission plumes underestimates aerosol-cloud-climate cooling",
+      "summary": "Stratocumulus are a major source of uncertainty for recent and future trends in aerosol-cloud-climate cooling because anthropogenic aerosols can modulate non-linear transitions in their radiative properties. Using a physics-informed, multiscale dynamical system that generalizes detailed simulation data, we show that su…",
+      "url": "https://arxiv.org/abs/2612.06265v1",
+      "publishedAt": "2026-12-03T18:48:49.000Z",
+      "tags": []
+    },
+    {
+      "id": "9d0e8c965e38",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Probing Regular Black Holes Through Their Explosions",
+      "summary": "The Schwarzschild metric, which describes the spacetime of a non-rotating, uncharged black hole, has a curvature singularity at the origin. Proposals to regularise this singularity modify the event horizon and the predicted Hawking radiation spectra. In this work we consider the regularised Bardeen, Hayward, Simpson-Vi…",
+      "url": "https://arxiv.org/abs/2612.06246v1",
+      "publishedAt": "2026-12-03T18:41:01.000Z",
+      "tags": []
+    },
+    {
+      "id": "36ce543d5bf5",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The vertex deviation of young giants with Gaia DR4: Two types of spiral arm in the Milky Way disc?",
+      "summary": "The nature of the spiral arms of the Milky Way is still under debate. The vertex deviation, $l_{\\mathrm{v}}$, measures the tilt of the velocity ellipse in the radial--azimuthal velocity plane and provides a critical test of spiral-arm models. Classical density-wave theory predicts that $l_{\\mathrm{v}}$ changes sign bot…",
+      "url": "https://arxiv.org/abs/2612.06229v1",
+      "publishedAt": "2026-12-03T18:32:01.000Z",
+      "tags": []
+    },
+    {
+      "id": "ab0f7787ea33",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Microlensing black holes from Gaia Data Release 4",
+      "summary": "Gaia Data Release 4 (DR4) has provided a rich dataset of time-resolved photometric and astrometric measurements. We revisit the 28 microlensing events designated as dark remnant (neutron star or black hole) lens candidates in the Gaia DR4 microlensing catalogue with an in-depth analysis. We perform joint fits to time-s…",
+      "url": "https://arxiv.org/abs/2612.06217v1",
+      "publishedAt": "2026-12-03T18:25:35.000Z",
+      "tags": []
+    },
+    {
+      "id": "13ea5a8ec393",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Real-time Identification of Space Weather Important Events",
+      "summary": "A key challenge in heliophysics is accurately predicting the timing and location of powerful solar eruptions that propagate high-impact space weather disturbances throughout the heliosphere. This paper reviews methods for locating magnetic non-potentiality signatures within active regions---specifically at the low-coro…",
+      "url": "https://arxiv.org/abs/2612.06211v1",
+      "publishedAt": "2026-12-03T18:19:53.000Z",
+      "tags": []
+    },
+    {
+      "id": "850835db30f2",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "GRAVITAX: testing gravity with a differentiable Boltzmann code",
+      "summary": "Departures from general relativity on cosmological scales can be described by two functions of time and scale, $μ$ and $Σ$, which modify the Poisson and lensing equations. The most general tests let both vary in bins of redshift and scale, but every bin adds a parameter to the Einstein-Boltzmann equations, and sampling…",
+      "url": "https://arxiv.org/abs/2612.06208v1",
+      "publishedAt": "2026-12-03T18:18:51.000Z",
+      "tags": []
+    },
+    {
+      "id": "0b4b320556ca",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "A rotating black-hole mimicker at all spins: the black shell, its thermodynamics and its electromagnetic observables",
+      "summary": "Testing whether the dark compact objects we observe are Kerr black holes requires concrete alternatives. The black shell, motivated by string theory, is one such horizonless black-hole mimicker. It has an anti--de Sitter (AdS) interior bounded by a brane, and on the brane lives a hot gas of traceless matter with a larg…",
+      "url": "https://arxiv.org/abs/2612.06195v1",
+      "publishedAt": "2026-12-03T18:15:17.000Z",
+      "tags": []
+    },
+    {
+      "id": "a934bb36d0bb",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Gaia Data Release 4. Content and Properties",
+      "summary": "We present Gaia DR4, consisting of astrometry, photometry, radial velocities, and astrometric, photometric, and spectroscopic time series data for 2.8 billion sources brighter than G~23. A high-quality curated subset of 2 billion sources is included. This summary of Gaia DR4 is aimed at orienting the user toward the da…",
+      "url": "https://arxiv.org/abs/2612.06191v1",
+      "publishedAt": "2026-12-03T18:12:29.000Z",
+      "tags": []
+    },
+    {
+      "id": "08af02fb643f",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Accelerating Bayesian inference of GWTC-4.0 with GPU-native samplers",
+      "summary": "Next-generation gravitational-wave observatories will detect orders of magnitude more signals than current detectors. At this scale, parameter estimation with existing pipelines would become a bottleneck, as it takes hours to days per event. One way to speed up these analyses is GPU-native sampling, which takes advanta…",
+      "url": "https://arxiv.org/abs/2612.06190v1",
+      "publishedAt": "2026-12-03T18:11:33.000Z",
+      "tags": []
+    },
+    {
+      "id": "fb6671aa3bf1",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Spatially Resolved Dust Obscuration at $z=5$: Insights from Live Dust Modelling",
+      "summary": "Dust absorbs stellar UV/optical emission and re-emits the energy at infrared wavelengths, shaping the spectral energy distributions and observed morphologies of galaxies. Yet its spatial distribution relative to stellar emission remains poorly constrained, particularly at high redshift. We employ the NewCluster spin-of…",
+      "url": "https://arxiv.org/abs/2612.06181v1",
+      "publishedAt": "2026-12-03T18:05:26.000Z",
+      "tags": []
+    },
+    {
       "id": "a8b7409fcd59",
       "agency": "nasa",
       "source": "NASA breaking news",
@@ -295,8 +486,109 @@
         "General",
         "Aeronautics",
         "Aeronautics Research",
-        "Glenn Research Center"
+        "Glenn Research Center",
+        "Subsonic Vehicle Technologies and Tools"
       ]
+    },
+    {
+      "id": "bc1400d280e5",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets",
+      "summary": "Gaia DR4 delivers astrometric orbital solutions for 150 059 sources, mainly within 200 pc, with photocentric mass functions <0.5 M_sun, including 1088 two-Keplerian solutions. A significant fraction are spurious, and for planets and brown dwarfs the main false positives are \"twin binaries\", whose photocenter orbit mimi…",
+      "url": "https://arxiv.org/abs/2612.06171v1",
+      "publishedAt": "2026-12-03T17:59:53.000Z",
+      "tags": []
+    },
+    {
+      "id": "49b9d540a186",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Gaia Data Release 4: Global patterns in the quasar proper motions",
+      "summary": "Gaia Data Release 4 includes Gaia-CRF4, a catalogue of 2827696 quasars with high-quality astrometric data that define the celestial reference frame of Gaia DR4. The measured parallaxes and proper motions of quasars are important indicators of possible systematic errors in the Gaia astrometry, but could also encode inte…",
+      "url": "https://arxiv.org/abs/2612.06165v1",
+      "publishedAt": "2026-12-03T17:51:50.000Z",
+      "tags": []
+    },
+    {
+      "id": "5229166d999e",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The Oxygen Fugacity Gradient of Rocky Worlds",
+      "summary": "Oxygen fugacity is a key controlling parameter in rocky bodies (Solar system planets and moons, and exoplanets), as it describes the oxidation state of their mantles and how this is chemically expressed as secondary or hybrid atmospheres. Yet, several fundamental aspects of its theoretical behavior have received insuff…",
+      "url": "https://arxiv.org/abs/2612.06151v1",
+      "publishedAt": "2026-12-03T17:42:53.000Z",
+      "tags": []
+    },
+    {
+      "id": "ae0b7c3cef6a",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Do the Hardest Fermi-LAT Photons from Flat Spectrum Radio Quasars Follow Their GeV Flares?",
+      "summary": "Fermi Large Area Telescope (LAT) photons above 100 GeV from flat spectrum radio quasars (FSRQs) arrive both during flares and during quiescence, and a recent search finds about half of them in flares. Such a fraction needs a reference value. For 27 FSRQs from the fourth catalog of hard Fermi-LAT sources (4FHL), we comp…",
+      "url": "https://arxiv.org/abs/2612.06150v1",
+      "publishedAt": "2026-12-03T17:42:42.000Z",
+      "tags": []
+    },
+    {
+      "id": "32b5e0c1804c",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "From the flash to the wind. Following up the environmental response to the S255IR NIRS 3 accretion burst",
+      "summary": "We investigate the evolution of the accretion burst in S255 NIRS 3, mapping the propagation of the outburst through the circumstellar environment and characterising the physical changes triggered by this event. We employed multi-epoch medium-resolution NIR IFU data from SINFONI and NIFS (J, H, and K bands). By comparin…",
+      "url": "https://arxiv.org/abs/2612.06144v1",
+      "publishedAt": "2026-12-03T17:40:42.000Z",
+      "tags": []
+    },
+    {
+      "id": "0e02676340b1",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Polarimetric VLBI constraints on the magnetic field in the inner jet of the Seyfert galaxy 3C 120",
+      "summary": "We present quasi-simultaneous multi-frequency VLBI polarimetric observations of the inner jet of the AGN 3C 120, obtained with the VLBA and Effelsberg at 12, 15, 24, and 43 GHz, and with the GMVA at 86 GHz. After aligning the images using optically thin jet features, we measure the frequency-dependent shift of the appa…",
+      "url": "https://arxiv.org/abs/2612.06140v1",
+      "publishedAt": "2026-12-03T17:39:21.000Z",
+      "tags": []
+    },
+    {
+      "id": "f6b1977bc5dc",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Beas: A Stellar Stream Discovered in Gaia DR4",
+      "summary": "We report the discovery of Beas, a stellar stream in the southern Galactic halo identified with proper motions from Gaia Data Release 4 (DR4) and deep photometry from the third data release of the DECam Local Volume Exploration survey (DELVE DR3). Beas extends ~55 deg across the sky at a nearly constant heliocentric di…",
+      "url": "https://arxiv.org/abs/2612.06135v1",
+      "publishedAt": "2026-12-03T17:37:37.000Z",
+      "tags": []
+    },
+    {
+      "id": "40165055414a",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Gaia Data Release 4: Deblending the RVS spectra",
+      "summary": "The Radial Velocity Spectrometer (RVS) onboard Gaia is a slitless spectrograph, so the spectra of neighbouring sources overlap on the focal plane. Overlapping spectra were excluded from the processing for Gaia DR2, which limited the sky completeness of the radial velocity catalogue and allowed some spurious radial velo…",
+      "url": "https://arxiv.org/abs/2612.06128v1",
+      "publishedAt": "2026-12-03T17:33:07.000Z",
+      "tags": []
+    },
+    {
+      "id": "2ca633a4864c",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Are Long Gamma-Ray Burst Jets Launched by MADs?",
+      "summary": "The exact launching mechanism of ultra-relativistic jets in gamma-ray bursts (GRBs) remains unclear. In the collapsar scenario, recent numerical simulations favour the Blandford--Znajek mechanism operating in magnetically arrested discs (MADs). Using time-dependent accretion histories derived from MESA progenitors, the…",
+      "url": "https://arxiv.org/abs/2612.06119v1",
+      "publishedAt": "2026-12-03T17:28:34.000Z",
+      "tags": []
+    },
+    {
+      "id": "ee079e4f31f0",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Gaia Data Release 4: Processing of emission-line stars by the RVS and Apsis pipelines",
+      "summary": "Various types of stars show emission lines in their spectrum. These spectroscopic features often vary with time, providing valuable insight into the dynamics of the phenomena involved. For the first time, the fourth release of the Gaia catalogue contains epoch RVS and BP/RP spectra acquired over 66 months of observatio…",
+      "url": "https://arxiv.org/abs/2612.06096v1",
+      "publishedAt": "2026-12-03T17:18:50.000Z",
+      "tags": []
     },
     {
       "id": "c07f41861398",
@@ -326,42 +618,6 @@
       "publishedAt": "2026-12-03T15:40:36.000Z",
       "tags": [
         "International Space Station (ISS)"
-      ]
-    },
-    {
-      "id": "7f2a2cb29f30",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-      "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to…",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-      "publishedAt": "2026-12-03T07:56:43.000Z",
-      "tags": [
-        "Blogs"
-      ]
-    },
-    {
-      "id": "60cb0b1f5ee1",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-      "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree…",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-      "publishedAt": "2026-12-03T07:12:31.000Z",
-      "tags": [
-        "Blogs"
-      ]
-    },
-    {
-      "id": "5f65ed99c2c1",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-      "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professio…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-      "publishedAt": "2026-12-03T05:05:00.000Z",
-      "tags": [
-        "APOD"
       ]
     },
     {
@@ -462,106 +718,6 @@
       "summary": "A team of astronomers have discovered a third planet orbiting the star Beta Pictoris. The new planet, Beta Pictoris d, is 100 times fainter than Beta Pictoris b — the first planet discovered in the same system — and is among the lightest exoplanets ever to be imaged from the ground. After spotting the planet using the…",
       "url": "https://www.eso.org/public/news/eso2609/",
       "publishedAt": "2026-07-15T12:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "fd5e4c61c44b",
-      "agency": "esa",
-      "source": "ESA/Hubble news",
-      "title": "Science Release: Hubble discovers first of star cluster’s missing black holes",
-      "summary": "The massive globular star cluster Omega Centauri has puzzled astronomers for decades. It should be filled with black holes left behind by exploding stars, yet evidence for them is scarce. Now, astronomers using archival data from the NASA/ESA Hubble Space Telescope and supportive observations from the NASA/ESA/CSA Jame…",
-      "url": "https://esahubble.org/news/heic2610/",
-      "publishedAt": "2026-07-13T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "2f49732bfb31",
-      "agency": "eso",
-      "source": "ESO press releases",
-      "title": "Older than the Sun: Astronomers find new clues to the origin of interstellar comet 3I/ATLAS",
-      "summary": "Astronomers have used the European Southern Observatory's Very Large Telescope (ESO's VLT) to study the composition of 3I/ATLAS, the brightest interstellar object ever seen, in detail. By measuring specific chemical fingerprints — the first observations of this kind for a comet that formed outside the Solar System — th…",
-      "url": "https://www.eso.org/public/news/eso2608/",
-      "publishedAt": "2026-07-06T09:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "5f25b1c34a64",
-      "agency": "eso",
-      "source": "ESO press releases",
-      "title": "\"Beyond the limit\": one million satellites and mirrors in space pose grave threat to the night sky",
-      "summary": "A new European Southern Observatory (ESO) study has found that current proposals to launch over 1.7 million satellites into orbit, including extremely bright ones, would have “devastating consequences for astronomy.” According to the study, no more than 100 000 faint satellites, below naked eye visibility, should orbit…",
-      "url": "https://www.eso.org/public/news/eso2607/",
-      "publishedAt": "2026-07-01T12:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "4aa41f616de8",
-      "agency": "esa",
-      "source": "ESA/Hubble news",
-      "title": "Science Release: Hubble details early galaxy transforming neighbourhood",
-      "summary": "Astronomers using the NASA/ESA Hubble Space Telescope have found something they never expected: ultraviolet light from a galaxy that existed just 1.4 billion years after the Big Bang. That galaxy contains tightly clustered young stars that produce ionising light capable of transforming the opaque, neutral gas within an…",
-      "url": "https://esahubble.org/news/heic2609/",
-      "publishedAt": "2026-06-23T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "9f660dbedd4a",
-      "agency": "eso",
-      "source": "ESO press releases",
-      "title": "Strange winds reveal strongest hints yet of magnetic activity in exoplanets",
-      "summary": "A team of astronomers has found the strongest evidence yet that some planets outside our Solar System may be magnetic. Using the European Southern Observatory’s Very Large Telescope (ESO's VLT) and the Gemini North telescope, the researchers measured wind speeds on seven very hot, Jupiter-like exoplanets. The observati…",
-      "url": "https://www.eso.org/public/news/eso2606/",
-      "publishedAt": "2026-06-02T09:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "fcf903c5aba3",
-      "agency": "esa",
-      "source": "ESA/Hubble news",
-      "title": "Photo Release: Hubble dazzles with young stars in Trifid Nebula for 36th anniversary",
-      "summary": "The NASA/ESA Hubble Space Telescope looked at a scene it first captured in 1997 in honour of its 36th anniversary: a small portion of a star-forming region about 5000 light-years away in the constellation Sagittarius, known as the Trifid Nebula. The image shows changes over incredibly short timescales and instills a se…",
-      "url": "https://esahubble.org/news/heic2608/",
-      "publishedAt": "2026-04-20T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "bcf281fe44ca",
-      "agency": "eso",
-      "source": "ESO press releases",
-      "title": "First light for PoET: shining (sun)light on exoplanet research",
-      "summary": "The Paranal solar ESPRESSO Telescope (PoET), installed at the European Southern Observatory's (ESO's) Paranal site in Chile, has made its first observations. The telescope will work with ESO's ESPRESSO instrument to study the Sun in detail. Described as a solar telescope for planet hunters, PoET aims to understand how…",
-      "url": "https://www.eso.org/public/news/eso2605/",
-      "publishedAt": "2026-04-09T12:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1d1bf1aaa4be",
-      "agency": "esa",
-      "source": "ESA/Hubble news",
-      "title": "Photo Release: Hubble revisits Crab Nebula to track 25 years of expansion",
-      "summary": "Nearly a millennium ago, astronomers witnessed a brilliant new star blazing in the sky — a supernova so bright it was visible in daylight for weeks. Today, its expanding remnant, the Crab Nebula, continues to evolve 6,500 light-years away. First linked to historical records by Edwin Hubble, the nebula has since been st…",
-      "url": "https://esahubble.org/news/heic2607/",
-      "publishedAt": "2026-03-23T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "fc6f29c600b1",
-      "agency": "esa",
-      "source": "ESA/Hubble news",
-      "title": "Science Release: Hubble unexpectedly catches comet breaking up",
-      "summary": "Comet K1, whose full name is Comet C/2025 K1 (ATLAS), had just passed its closest approach to the Sun and was heading out of the Solar System. Though it had been intact just days before, K1 fragmented into at least four pieces while the NASA/ESA Hubble Space Telescope was watching. The odds of that happening while Hubb…",
-      "url": "https://esahubble.org/news/heic2606/",
-      "publishedAt": "2026-03-18T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "67b2e29862d2",
-      "agency": "esa",
-      "source": "ESA/Hubble news",
-      "title": "Science Release: Hubble identifies one of darkest known galaxies",
-      "summary": "Most galaxies in the nearby Universe are quite luminous, but some are so faint they’re nearly invisible. Astronomers, using the NASA/ESA Hubble Space Telescope in combination with other observatories, identified a galaxy that appears to be almost entirely dominated by dark matter with only a smattering of stars. The ga…",
-      "url": "https://esahubble.org/news/heic2605/",
-      "publishedAt": "2026-02-18T15:00:00.000Z",
       "tags": []
     }
   ]
