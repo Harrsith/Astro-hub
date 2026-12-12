@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:58:02.399Z",
+  "generatedAt": "2026-12-12T05:20:05.191Z",
   "sourceCount": 5,
   "itemCount": 70,
   "errors": [],
@@ -14,252 +14,342 @@
   },
   "items": [
     {
-      "id": "9f5e5143a9c2",
+      "id": "6a7b3cfbbf2d",
       "agency": "exo",
-      "ra": 354.741581,
-      "dec": 75.6852317,
+      "ra": 268.962375,
+      "dec": -31.817,
       "source": "NASA Exoplanet Archive",
-      "title": "TOI-1758 b — catalog entry updated",
-      "summary": "Orbits TOI-1758: discovered via Transit, 2024, 3.62x Earth radius, 6.90x Earth mass, 20.7-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-1758",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
+      "title": "OGLE-2018-BLG-1647L b — catalog entry updated",
+      "summary": "Orbits OGLE-2018-BLG-1647L: discovered via Microlensing, 2022, 13.80x Earth radius, 308.29x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1647L",
+      "publishedAt": "2026-12-12T05:20:01.882Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "636eaede3eb5",
+      "agency": "exo",
+      "ra": 298.1772916,
+      "dec": 42.2370289,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-1711 b — catalog entry updated",
+      "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
+      "publishedAt": "2026-12-12T05:20:01.882Z",
       "tags": [
         "Transit"
       ]
     },
     {
-      "id": "5af1dfd1728f",
+      "id": "168b3ad5f4ad",
       "agency": "exo",
-      "ra": 291.0571451,
-      "dec": 44.632306,
+      "ra": 274.283375,
+      "dec": -26.3596389,
       "source": "NASA Exoplanet Archive",
-      "title": "Kepler-607 c — catalog entry updated",
-      "summary": "Orbits Kepler-607: discovered via Transit, 2021, 2.76x Earth radius, 8.05x Earth mass, 39.7-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-607",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
+      "title": "KMT-2018-BLG-1743L b — catalog entry updated",
+      "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
+      "publishedAt": "2026-12-12T05:20:01.882Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "f37132a420ee",
+      "agency": "exo",
+      "ra": 265.743417,
+      "dec": -25.5739167,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2019-BLG-1339L b — catalog entry updated",
+      "summary": "Orbits KMT-2019-BLG-1339L: discovered via Microlensing, 2020, 13.70x Earth radius, 397.00x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2019-BLG-1339L",
+      "publishedAt": "2026-12-12T05:20:01.882Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "3aa7288092c5",
+      "agency": "exo",
+      "ra": 269.014,
+      "dec": -29.0828889,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
+      "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
+      "publishedAt": "2026-12-12T05:20:01.882Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "41ce43ef4f92",
+      "agency": "exo",
+      "ra": 267.8535833,
+      "dec": -29.74225,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
+      "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
+      "publishedAt": "2026-12-12T05:20:01.882Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "4fc4bf09fa92",
+      "agency": "exo",
+      "ra": 263.577917,
+      "dec": -27.14275,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
+      "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
+      "publishedAt": "2026-12-12T05:20:01.882Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "5b4ff99e6aa4",
+      "agency": "exo",
+      "ra": 83.0488162,
+      "dec": -44.6745698,
+      "source": "NASA Exoplanet Archive",
+      "title": "TOI-7550 b — catalog entry updated",
+      "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
+      "publishedAt": "2026-12-12T05:20:01.881Z",
       "tags": [
         "Transit"
       ]
     },
     {
-      "id": "25ee1937b4e7",
+      "id": "3bdca93ffce1",
       "agency": "exo",
-      "ra": 282.1113206,
-      "dec": 42.3545514,
+      "ra": 268.8604583,
+      "dec": -30.7249194,
       "source": "NASA Exoplanet Archive",
-      "title": "Kepler-583 b — catalog entry updated",
-      "summary": "Orbits Kepler-583: discovered via Transit, 2016, 2.28x Earth radius, 5.82x Earth mass, 6.5-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-583",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
+      "title": "KMT-2025-BLG-1160L b — catalog entry updated",
+      "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
+      "publishedAt": "2026-12-12T05:20:01.881Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "b76dbe53a7c4",
+      "agency": "exo",
+      "ra": 270.798625,
+      "dec": -27.4811111,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2022-BLG-1818L c — catalog entry updated",
+      "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
+      "publishedAt": "2026-12-12T05:20:01.881Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "7098d3057130",
+      "agency": "exo",
+      "ra": 171.8440734,
+      "dec": 68.1810449,
+      "source": "NASA Exoplanet Archive",
+      "title": "TIC 153919886 b — catalog entry updated",
+      "summary": "Orbits TIC 153919886: discovered via Transit, 2026, 2.71x Earth radius, 7.78x Earth mass, 2.1-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TIC_153919886",
+      "publishedAt": "2026-12-12T05:20:01.881Z",
       "tags": [
         "Transit"
       ]
     },
     {
-      "id": "43b6e2ee2e57",
+      "id": "36fa6b4976fc",
       "agency": "exo",
-      "ra": 130.4102091,
-      "dec": 17.6399744,
+      "ra": 268.051125,
+      "dec": -29.0279306,
       "source": "NASA Exoplanet Archive",
-      "title": "EPIC 211822797 b — catalog entry updated",
-      "summary": "Orbits EPIC 211822797: discovered via Transit, 2016, 1.92x Earth radius, 4.35x Earth mass, 21.2-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/EPIC_211822797",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
+      "title": "KMT-2022-BLG-2076L b — catalog entry updated",
+      "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
+      "publishedAt": "2026-12-12T05:20:01.881Z",
       "tags": [
-        "Transit"
+        "Microlensing"
       ]
     },
     {
-      "id": "19d3cfe2327f",
+      "id": "7d566f155b58",
       "agency": "exo",
-      "ra": 283.1137663,
-      "dec": 48.1312774,
+      "ra": 200.2443854,
+      "dec": 34.2776644,
       "source": "NASA Exoplanet Archive",
-      "title": "Kepler-1040 b — catalog entry updated",
-      "summary": "Orbits Kepler-1040: discovered via Transit, 2016, 2.08x Earth radius, 4.98x Earth mass, 201.1-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1040",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "87220bac032c",
-      "agency": "exo",
-      "ra": 288.2341025,
-      "dec": 40.520897,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-150 c — catalog entry updated",
-      "summary": "Orbits Kepler-150: discovered via Transit, 2014, 3.69x Earth radius, 13.20x Earth mass, 7.4-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-150",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "bab3a9113aaa",
-      "agency": "exo",
-      "ra": 294.1378921,
-      "dec": 42.3704075,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-374 b — catalog entry updated",
-      "summary": "Orbits Kepler-374: discovered via Transit, 2014, 1.03x Earth radius, 1.08x Earth mass, 1.9-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-374",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "72917210c9de",
-      "agency": "exo",
-      "ra": 299.1275257,
-      "dec": 47.5938319,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-272 d — catalog entry updated",
-      "summary": "Orbits Kepler-272: discovered via Transit, 2014, 2.25x Earth radius, 5.69x Earth mass, 10.9-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-272",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "8a5fe98d28b0",
-      "agency": "exo",
-      "ra": 285.7515347,
-      "dec": 41.3356739,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-354 c — catalog entry updated",
-      "summary": "Orbits Kepler-354: discovered via Transit, 2014, 1.31x Earth radius, 2.27x Earth mass, 16.9-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-354",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "a53ac74e6880",
-      "agency": "exo",
-      "ra": 297.3159994,
-      "dec": 46.0232642,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-257 d — catalog entry updated",
-      "summary": "Orbits Kepler-257: discovered via Transit, 2014, 4.95x Earth radius, 21.70x Earth mass, 24.7-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-257",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "5a058a5c2549",
-      "agency": "exo",
-      "ra": 291.960662,
-      "dec": 42.4329567,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-343 b — catalog entry updated",
-      "summary": "Orbits Kepler-343: discovered via Transit, 2014, 2.41x Earth radius, 6.39x Earth mass, 9.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-343",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "27218b818f27",
-      "agency": "exo",
-      "ra": 281.3487514,
-      "dec": 44.2952525,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-322 b — catalog entry updated",
-      "summary": "Orbits Kepler-322: discovered via Transit, 2014, 1.01x Earth radius, 1.01x Earth mass, 1.7-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-322",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "764c88530310",
-      "agency": "exo",
-      "ra": 293.6369437,
-      "dec": 42.8248275,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-81 b — catalog entry updated",
-      "summary": "Orbits Kepler-81: discovered via Transit, 2012, 2.42x Earth radius, 17.20x Earth mass, 6.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-81",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "2a67f6aae864",
-      "agency": "exo",
-      "ra": 285.0033888,
-      "dec": -69.9450664,
-      "source": "NASA Exoplanet Archive",
-      "title": "HD 175167 b — catalog entry updated",
-      "summary": "Orbits HD 175167: discovered via Radial Velocity, 2009, 12.30x Earth radius, 4703.86x Earth mass, 1175.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_175167",
-      "publishedAt": "2026-12-11T08:57:53.005Z",
+      "title": "GJ 508.2 b — catalog entry updated",
+      "summary": "Orbits GJ 508.2: discovered via Radial Velocity, 2025, 587.98x Earth mass, 5300.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ_508.2",
+      "publishedAt": "2026-12-12T05:20:01.881Z",
       "tags": [
         "Radial Velocity"
       ]
     },
     {
-      "id": "c0f8b0bba5a6",
+      "id": "f5b549301f5f",
       "agency": "exo",
-      "ra": 249.6966397,
-      "dec": 64.559181,
+      "ra": 269.4067917,
+      "dec": -28.7150611,
       "source": "NASA Exoplanet Archive",
-      "title": "TOI-1269 c — catalog entry updated",
-      "summary": "Orbits TOI-1269: discovered via Transit, 2026, 2.23x Earth radius, 5.60x Earth mass, 9.2-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-1269",
-      "publishedAt": "2026-12-11T08:57:53.004Z",
+      "title": "KMT-2023-BLG-0469L b — catalog entry updated",
+      "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
+      "publishedAt": "2026-12-12T05:20:01.881Z",
       "tags": [
-        "Transit"
+        "Microlensing"
       ]
     },
     {
-      "id": "d234cc7ceea5",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
-      "summary": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
-      "publishedAt": "2026-12-11T05:05:00.000Z",
+      "id": "b414b5372466",
+      "agency": "exo",
+      "ra": 272.4713333,
+      "dec": -29.7622111,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2019-BLG-1367L b — catalog entry updated",
+      "summary": "Orbits KMT-2019-BLG-1367L: discovered via Microlensing, 2023, 1.85x Earth radius, 4.08x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2019-BLG-1367L",
+      "publishedAt": "2026-12-12T05:20:01.881Z",
       "tags": [
-        "APOD"
+        "Microlensing"
       ]
     },
     {
-      "id": "6448501698f9",
+      "id": "5da5767a60c8",
       "agency": "nasa",
       "source": "NASA breaking news",
-      "title": "Twin Cyclones, Opposite Spin",
-      "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "title": "Historical Wind Tunnel Gallery",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gall…",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "publishedAt": "2026-12-11T19:22:28.000Z",
       "tags": [
-        "Earth Observatory",
-        "Hurricanes & Typhoons"
+        "Beginners Guide to Aeronautics"
       ]
     },
     {
-      "id": "d7d5f8dcac24",
+      "id": "a33f0d863b4e",
       "agency": "nasa",
       "source": "NASA breaking news",
-      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And…",
-      "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-      "publishedAt": "2026-12-10T22:55:00.000Z",
+      "title": "Basic Object Motion",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general…",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "publishedAt": "2026-12-11T17:05:34.000Z",
       "tags": [
-        "Citizen Science",
-        "Science & Research",
-        "Uncategorized"
+        "Beginners Guide to Aeronautics",
+        "Aeronautics STEM"
+      ]
+    },
+    {
+      "id": "eff0be95d6ba",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Motion of Free Falling Object",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its moti…",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "publishedAt": "2026-12-11T17:04:57.000Z",
+      "tags": [
+        "Beginners Guide to Aeronautics",
+        "Aeronautics STEM"
+      ]
+    },
+    {
+      "id": "e38876faaafc",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Free Fall without Air Resistance",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravi…",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "publishedAt": "2026-12-11T17:04:40.000Z",
+      "tags": [
+        "Beginners Guide to Aeronautics",
+        "Aeronautics STEM"
+      ]
+    },
+    {
+      "id": "e2073fb23252",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Falling Object with Air Resistance",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equatio…",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "publishedAt": "2026-12-11T17:04:24.000Z",
+      "tags": [
+        "Beginners Guide to Aeronautics",
+        "Aeronautics STEM"
+      ]
+    },
+    {
+      "id": "d6cdd79b7c82",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Aircraft Motion – Newton’s first law",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless comp…",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "publishedAt": "2026-12-11T17:03:30.000Z",
+      "tags": [
+        "Beginners Guide to Aeronautics",
+        "Aeronautics STEM"
+      ]
+    },
+    {
+      "id": "c2535ec05fef",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Aircraft Translations",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In…",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "publishedAt": "2026-12-11T17:03:11.000Z",
+      "tags": [
+        "Beginners Guide to Aeronautics",
+        "Aeronautics STEM"
+      ]
+    },
+    {
+      "id": "7fa4b0340397",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Airplane Parts and Function",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft…",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+      "publishedAt": "2026-12-11T17:02:03.000Z",
+      "tags": [
+        "Beginners Guide to Aeronautics",
+        "Aeronautics STEM"
+      ]
+    },
+    {
+      "id": "0105148a60f0",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Fuselage",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which h…",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+      "publishedAt": "2026-12-11T17:01:46.000Z",
+      "tags": [
+        "Beginners Guide to Aeronautics",
+        "Aeronautics STEM"
+      ]
+    },
+    {
+      "id": "4921b025a7c5",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Winglets",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is…",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+      "publishedAt": "2026-12-11T17:01:11.000Z",
+      "tags": [
+        "Beginners Guide to Aeronautics",
+        "Aeronautics STEM"
       ]
     },
     {
@@ -513,44 +603,6 @@
       "tags": []
     },
     {
-      "id": "6009f4d4aef6",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping…",
-      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-      "publishedAt": "2026-12-10T16:30:00.000Z",
-      "tags": [
-        "ISS Research",
-        "International Space Station (ISS)"
-      ]
-    },
-    {
-      "id": "59e56bfade1e",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Replica Spacesuit at Embassy of Italy",
-      "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s…",
-      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-      "publishedAt": "2026-12-10T16:12:40.000Z",
-      "tags": []
-    },
-    {
-      "id": "6ec42781c35d",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-      "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review and…",
-      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-      "publishedAt": "2026-12-10T14:40:16.000Z",
-      "tags": [
-        "Langley Research Center",
-        "Aeronautics Research Mission Directorate",
-        "Hi-Rate Composite Aircraft Manufacturing",
-        "Research and Technology Mission Directorate"
-      ]
-    },
-    {
       "id": "10738703c49c",
       "agency": "eso",
       "source": "ESO press releases",
@@ -559,58 +611,6 @@
       "url": "https://www.eso.org/public/news/eso2615/",
       "publishedAt": "2026-12-10T08:00:00.000Z",
       "tags": []
-    },
-    {
-      "id": "3e6ada449d3e",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-      "publishedAt": "2026-12-10T05:05:00.000Z",
-      "tags": [
-        "APOD"
-      ]
-    },
-    {
-      "id": "cdd52ea9b09a",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "A Wet Turnaround for the Four Corners",
-      "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-      "publishedAt": "2026-12-10T05:01:00.000Z",
-      "tags": [
-        "Earth Observatory",
-        "GRACE (Gravity Recovery And Climate Experiment)",
-        "GRACE-FO (Gravity Recovery and Climate Experiment Follow-on)",
-        "Surface Water"
-      ]
-    },
-    {
-      "id": "1deff04533ae",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contribut…",
-      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-      "publishedAt": "2026-12-09T23:16:19.000Z",
-      "tags": [
-        "Science Activation"
-      ]
-    },
-    {
-      "id": "92b5534ef01c",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Tr…",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "publishedAt": "2026-12-09T21:58:09.000Z",
-      "tags": [
-        "Moon Base",
-        "Kennedy Space Center"
-      ]
     },
     {
       "id": "96882d792a27",
