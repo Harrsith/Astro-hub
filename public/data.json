@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:20:05.191Z",
+  "generatedAt": "2026-12-12T21:43:08.824Z",
   "sourceCount": 5,
   "itemCount": 70,
   "errors": [],
@@ -14,48 +14,6 @@
   },
   "items": [
     {
-      "id": "6a7b3cfbbf2d",
-      "agency": "exo",
-      "ra": 268.962375,
-      "dec": -31.817,
-      "source": "NASA Exoplanet Archive",
-      "title": "OGLE-2018-BLG-1647L b — catalog entry updated",
-      "summary": "Orbits OGLE-2018-BLG-1647L: discovered via Microlensing, 2022, 13.80x Earth radius, 308.29x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1647L",
-      "publishedAt": "2026-12-12T05:20:01.882Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "636eaede3eb5",
-      "agency": "exo",
-      "ra": 298.1772916,
-      "dec": 42.2370289,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-1711 b — catalog entry updated",
-      "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
-      "publishedAt": "2026-12-12T05:20:01.882Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "168b3ad5f4ad",
-      "agency": "exo",
-      "ra": 274.283375,
-      "dec": -26.3596389,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2018-BLG-1743L b — catalog entry updated",
-      "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
-      "publishedAt": "2026-12-12T05:20:01.882Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
       "id": "f37132a420ee",
       "agency": "exo",
       "ra": 265.743417,
@@ -64,7 +22,7 @@
       "title": "KMT-2019-BLG-1339L b — catalog entry updated",
       "summary": "Orbits KMT-2019-BLG-1339L: discovered via Microlensing, 2020, 13.70x Earth radius, 397.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2019-BLG-1339L",
-      "publishedAt": "2026-12-12T05:20:01.882Z",
+      "publishedAt": "2026-12-12T21:43:04.237Z",
       "tags": [
         "Microlensing"
       ]
@@ -78,7 +36,7 @@
       "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
       "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
-      "publishedAt": "2026-12-12T05:20:01.882Z",
+      "publishedAt": "2026-12-12T21:43:04.237Z",
       "tags": [
         "Microlensing"
       ]
@@ -92,7 +50,7 @@
       "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
       "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
-      "publishedAt": "2026-12-12T05:20:01.882Z",
+      "publishedAt": "2026-12-12T21:43:04.237Z",
       "tags": [
         "Microlensing"
       ]
@@ -106,7 +64,7 @@
       "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
       "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
-      "publishedAt": "2026-12-12T05:20:01.882Z",
+      "publishedAt": "2026-12-12T21:43:04.237Z",
       "tags": [
         "Microlensing"
       ]
@@ -120,7 +78,7 @@
       "title": "TOI-7550 b — catalog entry updated",
       "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
-      "publishedAt": "2026-12-12T05:20:01.881Z",
+      "publishedAt": "2026-12-12T21:43:04.236Z",
       "tags": [
         "Transit"
       ]
@@ -134,7 +92,7 @@
       "title": "KMT-2025-BLG-1160L b — catalog entry updated",
       "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
-      "publishedAt": "2026-12-12T05:20:01.881Z",
+      "publishedAt": "2026-12-12T21:43:04.236Z",
       "tags": [
         "Microlensing"
       ]
@@ -148,7 +106,7 @@
       "title": "KMT-2022-BLG-1818L c — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
-      "publishedAt": "2026-12-12T05:20:01.881Z",
+      "publishedAt": "2026-12-12T21:43:04.236Z",
       "tags": [
         "Microlensing"
       ]
@@ -162,7 +120,7 @@
       "title": "TIC 153919886 b — catalog entry updated",
       "summary": "Orbits TIC 153919886: discovered via Transit, 2026, 2.71x Earth radius, 7.78x Earth mass, 2.1-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TIC_153919886",
-      "publishedAt": "2026-12-12T05:20:01.881Z",
+      "publishedAt": "2026-12-12T21:43:04.236Z",
       "tags": [
         "Transit"
       ]
@@ -176,7 +134,7 @@
       "title": "KMT-2022-BLG-2076L b — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
-      "publishedAt": "2026-12-12T05:20:01.881Z",
+      "publishedAt": "2026-12-12T21:43:04.236Z",
       "tags": [
         "Microlensing"
       ]
@@ -190,7 +148,7 @@
       "title": "GJ 508.2 b — catalog entry updated",
       "summary": "Orbits GJ 508.2: discovered via Radial Velocity, 2025, 587.98x Earth mass, 5300.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ_508.2",
-      "publishedAt": "2026-12-12T05:20:01.881Z",
+      "publishedAt": "2026-12-12T21:43:04.236Z",
       "tags": [
         "Radial Velocity"
       ]
@@ -204,7 +162,7 @@
       "title": "KMT-2023-BLG-0469L b — catalog entry updated",
       "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
-      "publishedAt": "2026-12-12T05:20:01.881Z",
+      "publishedAt": "2026-12-12T21:43:04.236Z",
       "tags": [
         "Microlensing"
       ]
@@ -218,9 +176,63 @@
       "title": "KMT-2019-BLG-1367L b — catalog entry updated",
       "summary": "Orbits KMT-2019-BLG-1367L: discovered via Microlensing, 2023, 1.85x Earth radius, 4.08x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2019-BLG-1367L",
-      "publishedAt": "2026-12-12T05:20:01.881Z",
+      "publishedAt": "2026-12-12T21:43:04.236Z",
       "tags": [
         "Microlensing"
+      ]
+    },
+    {
+      "id": "6a7b3cfbbf2d",
+      "agency": "exo",
+      "ra": 268.962375,
+      "dec": -31.817,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2018-BLG-1647L b — catalog entry updated",
+      "summary": "Orbits OGLE-2018-BLG-1647L: discovered via Microlensing, 2022, 13.80x Earth radius, 308.29x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1647L",
+      "publishedAt": "2026-12-12T21:43:04.236Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "636eaede3eb5",
+      "agency": "exo",
+      "ra": 298.1772916,
+      "dec": 42.2370289,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-1711 b — catalog entry updated",
+      "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
+      "publishedAt": "2026-12-12T21:43:04.236Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "168b3ad5f4ad",
+      "agency": "exo",
+      "ra": 274.283375,
+      "dec": -26.3596389,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2018-BLG-1743L b — catalog entry updated",
+      "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
+      "publishedAt": "2026-12-12T21:43:04.236Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "0d37df0cd304",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "publishedAt": "2026-12-12T05:05:00.000Z",
+      "tags": [
+        "APOD"
       ]
     },
     {
@@ -334,19 +346,6 @@
       "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which h…",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
       "publishedAt": "2026-12-11T17:01:46.000Z",
-      "tags": [
-        "Beginners Guide to Aeronautics",
-        "Aeronautics STEM"
-      ]
-    },
-    {
-      "id": "4921b025a7c5",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Winglets",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is…",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-      "publishedAt": "2026-12-11T17:01:11.000Z",
       "tags": [
         "Beginners Guide to Aeronautics",
         "Aeronautics STEM"
