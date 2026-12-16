@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:39:29.287Z",
+  "generatedAt": "2026-12-16T16:48:05.038Z",
   "sourceCount": 5,
   "itemCount": 70,
   "errors": [],
@@ -22,7 +22,7 @@
       "title": "TOI-7550 b — catalog entry updated",
       "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Transit"
       ]
@@ -36,7 +36,7 @@
       "title": "KMT-2025-BLG-1160L b — catalog entry updated",
       "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Microlensing"
       ]
@@ -50,7 +50,7 @@
       "title": "KMT-2022-BLG-1818L c — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Microlensing"
       ]
@@ -64,7 +64,7 @@
       "title": "TIC 153919886 b — catalog entry updated",
       "summary": "Orbits TIC 153919886: discovered via Transit, 2026, 2.71x Earth radius, 7.78x Earth mass, 2.1-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TIC_153919886",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Transit"
       ]
@@ -78,7 +78,7 @@
       "title": "KMT-2022-BLG-2076L b — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Microlensing"
       ]
@@ -92,7 +92,7 @@
       "title": "GJ 508.2 b — catalog entry updated",
       "summary": "Orbits GJ 508.2: discovered via Radial Velocity, 2025, 587.98x Earth mass, 5300.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ_508.2",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Radial Velocity"
       ]
@@ -106,7 +106,7 @@
       "title": "KMT-2023-BLG-0469L b — catalog entry updated",
       "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Microlensing"
       ]
@@ -120,7 +120,7 @@
       "title": "KMT-2019-BLG-1367L b — catalog entry updated",
       "summary": "Orbits KMT-2019-BLG-1367L: discovered via Microlensing, 2023, 1.85x Earth radius, 4.08x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2019-BLG-1367L",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Microlensing"
       ]
@@ -134,7 +134,7 @@
       "title": "OGLE-2018-BLG-1647L b — catalog entry updated",
       "summary": "Orbits OGLE-2018-BLG-1647L: discovered via Microlensing, 2022, 13.80x Earth radius, 308.29x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1647L",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Microlensing"
       ]
@@ -148,7 +148,7 @@
       "title": "Kepler-1711 b — catalog entry updated",
       "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Transit"
       ]
@@ -162,7 +162,7 @@
       "title": "KMT-2018-BLG-1743L b — catalog entry updated",
       "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Microlensing"
       ]
@@ -176,7 +176,7 @@
       "title": "KMT-2019-BLG-1339L b — catalog entry updated",
       "summary": "Orbits KMT-2019-BLG-1339L: discovered via Microlensing, 2020, 13.70x Earth radius, 397.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2019-BLG-1339L",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Microlensing"
       ]
@@ -190,7 +190,7 @@
       "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
       "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Microlensing"
       ]
@@ -204,7 +204,7 @@
       "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
       "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Microlensing"
       ]
@@ -218,9 +218,66 @@
       "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
       "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
-      "publishedAt": "2026-12-16T05:39:25.957Z",
+      "publishedAt": "2026-12-16T16:48:03.967Z",
       "tags": [
         "Microlensing"
+      ]
+    },
+    {
+      "id": "8b93f40c120b",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubi…",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "publishedAt": "2026-12-16T13:16:11.000Z",
+      "tags": [
+        "Stennis Space Center"
+      ]
+    },
+    {
+      "id": "b1c23290e0d8",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "publishedAt": "2026-12-16T13:06:22.000Z",
+      "tags": [
+        "Astrophysics",
+        "Astrophysics Division",
+        "Galaxies",
+        "Goddard Space Flight Center",
+        "Hubble Space Telescope",
+        "Spiral Galaxies",
+        "Stars",
+        "Supernovae",
+        "The Universe"
+      ]
+    },
+    {
+      "id": "1280a99062ae",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+      "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professi…",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+      "publishedAt": "2026-12-16T05:05:00.000Z",
+      "tags": [
+        "APOD"
+      ]
+    },
+    {
+      "id": "b380fd94a446",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+      "publishedAt": "2026-12-16T05:01:00.000Z",
+      "tags": [
+        "Aqua",
+        "Earth Observatory"
       ]
     },
     {
@@ -551,67 +608,6 @@
       "publishedAt": "2026-12-15T05:05:00.000Z",
       "tags": [
         "APOD"
-      ]
-    },
-    {
-      "id": "aa0a6f1e0a6a",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Many Shades of Lake Magadi",
-      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-      "publishedAt": "2026-12-15T05:01:00.000Z",
-      "tags": [
-        "Earth Observatory",
-        "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
-        "Landsat 9",
-        "Surface Water",
-        "Water Blooms"
-      ]
-    },
-    {
-      "id": "390fd8b0184a",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical pe…",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-      "publishedAt": "2026-12-14T21:57:22.000Z",
-      "tags": [
-        "International Space Station (ISS)",
-        "Kennedy Space Center",
-        "Missions"
-      ]
-    },
-    {
-      "id": "7cc44b529646",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Cyclones Spinning in Opposite Directions",
-      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun…",
-      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-      "publishedAt": "2026-12-14T19:08:48.000Z",
-      "tags": [
-        "Earth",
-        "Extreme Weather Events"
-      ]
-    },
-    {
-      "id": "9cc9f502a4d0",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Data to Discovery Challenge",
-      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-      "publishedAt": "2026-12-14T14:44:48.000Z",
-      "tags": [
-        "Prizes, Challenges, and Crowdsourcing Program",
-        "Center of Excellence for Collaborative Innovation (CoECI)",
-        "CoECI News",
-        "Get Involved",
-        "Open Science Data Repository (OSDR)",
-        "Opportunities to Contribute to NASA Missions & Get Involved",
-        "Prizes, Challenges, & Crowdsourcing News"
       ]
     },
     {
