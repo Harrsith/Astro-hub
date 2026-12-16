@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:48:05.038Z",
+  "generatedAt": "2026-12-16T23:50:06.776Z",
   "sourceCount": 5,
   "itemCount": 70,
   "errors": [],
@@ -22,7 +22,7 @@
       "title": "TOI-7550 b — catalog entry updated",
       "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Transit"
       ]
@@ -36,7 +36,7 @@
       "title": "KMT-2025-BLG-1160L b — catalog entry updated",
       "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Microlensing"
       ]
@@ -50,7 +50,7 @@
       "title": "KMT-2022-BLG-1818L c — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Microlensing"
       ]
@@ -64,7 +64,7 @@
       "title": "TIC 153919886 b — catalog entry updated",
       "summary": "Orbits TIC 153919886: discovered via Transit, 2026, 2.71x Earth radius, 7.78x Earth mass, 2.1-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TIC_153919886",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Transit"
       ]
@@ -78,7 +78,7 @@
       "title": "KMT-2022-BLG-2076L b — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Microlensing"
       ]
@@ -92,7 +92,7 @@
       "title": "GJ 508.2 b — catalog entry updated",
       "summary": "Orbits GJ 508.2: discovered via Radial Velocity, 2025, 587.98x Earth mass, 5300.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ_508.2",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Radial Velocity"
       ]
@@ -106,7 +106,7 @@
       "title": "KMT-2023-BLG-0469L b — catalog entry updated",
       "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Microlensing"
       ]
@@ -120,7 +120,7 @@
       "title": "KMT-2019-BLG-1367L b — catalog entry updated",
       "summary": "Orbits KMT-2019-BLG-1367L: discovered via Microlensing, 2023, 1.85x Earth radius, 4.08x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2019-BLG-1367L",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Microlensing"
       ]
@@ -134,7 +134,7 @@
       "title": "OGLE-2018-BLG-1647L b — catalog entry updated",
       "summary": "Orbits OGLE-2018-BLG-1647L: discovered via Microlensing, 2022, 13.80x Earth radius, 308.29x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1647L",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Microlensing"
       ]
@@ -148,7 +148,7 @@
       "title": "Kepler-1711 b — catalog entry updated",
       "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Transit"
       ]
@@ -162,7 +162,7 @@
       "title": "KMT-2018-BLG-1743L b — catalog entry updated",
       "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Microlensing"
       ]
@@ -176,7 +176,7 @@
       "title": "KMT-2019-BLG-1339L b — catalog entry updated",
       "summary": "Orbits KMT-2019-BLG-1339L: discovered via Microlensing, 2020, 13.70x Earth radius, 397.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2019-BLG-1339L",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Microlensing"
       ]
@@ -190,7 +190,7 @@
       "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
       "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Microlensing"
       ]
@@ -204,7 +204,7 @@
       "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
       "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Microlensing"
       ]
@@ -218,10 +218,53 @@
       "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
       "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
-      "publishedAt": "2026-12-16T16:48:03.967Z",
+      "publishedAt": "2026-12-16T23:49:36.536Z",
       "tags": [
         "Microlensing"
       ]
+    },
+    {
+      "id": "3eea6106caa9",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries…",
+      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+      "publishedAt": "2026-12-16T21:08:26.000Z",
+      "tags": []
+    },
+    {
+      "id": "70e35e507419",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remot…",
+      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+      "publishedAt": "2026-12-16T18:53:01.000Z",
+      "tags": []
+    },
+    {
+      "id": "1d892bd33be8",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck…",
+      "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+      "publishedAt": "2026-12-16T16:45:01.000Z",
+      "tags": [
+        "Earth",
+        "OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification, and Security – Apophis Explorer)"
+      ]
+    },
+    {
+      "id": "de49e2f61cc0",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification…",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "publishedAt": "2026-12-16T16:00:54.000Z",
+      "tags": []
     },
     {
       "id": "8b93f40c120b",
@@ -556,59 +599,6 @@
       "url": "https://arxiv.org/abs/2612.24871v1",
       "publishedAt": "2026-12-15T16:53:46.000Z",
       "tags": []
-    },
-    {
-      "id": "7d170328690c",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Great Egret at NASA Kennedy",
-      "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
-      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-      "publishedAt": "2026-12-15T16:32:13.000Z",
-      "tags": [
-        "Earth",
-        "Kennedy Space Center"
-      ]
-    },
-    {
-      "id": "5afab52ddb04",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-      "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fil…",
-      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-      "publishedAt": "2026-12-15T14:49:30.000Z",
-      "tags": []
-    },
-    {
-      "id": "7a06db869210",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Hubble Reveals the Darker Side of Star Formation",
-      "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-      "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-      "publishedAt": "2026-12-15T13:25:33.000Z",
-      "tags": [
-        "Absorption / Dark Nebulae",
-        "Astrophysics",
-        "Astrophysics Division",
-        "Goddard Space Flight Center",
-        "Hubble Space Telescope",
-        "Nebulae",
-        "The Universe"
-      ]
-    },
-    {
-      "id": "ea1335ae3ae2",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
-      "publishedAt": "2026-12-15T05:05:00.000Z",
-      "tags": [
-        "APOD"
-      ]
     },
     {
       "id": "10738703c49c",
