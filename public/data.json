@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:32:50.649Z",
+  "generatedAt": "2026-12-17T21:51:57.945Z",
   "sourceCount": 5,
   "itemCount": 70,
   "errors": [],
@@ -14,20 +14,6 @@
   },
   "items": [
     {
-      "id": "5b4ff99e6aa4",
-      "agency": "exo",
-      "ra": 83.0488162,
-      "dec": -44.6745698,
-      "source": "NASA Exoplanet Archive",
-      "title": "TOI-7550 b — catalog entry updated",
-      "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
       "id": "3bdca93ffce1",
       "agency": "exo",
       "ra": 268.8604583,
@@ -36,9 +22,65 @@
       "title": "KMT-2025-BLG-1160L b — catalog entry updated",
       "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
       "tags": [
         "Microlensing"
+      ]
+    },
+    {
+      "id": "fc2fe505a496",
+      "agency": "exo",
+      "ra": 223.5745925,
+      "dec": 32.0169985,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 131724 b — catalog entry updated",
+      "summary": "Orbits HD 131724: discovered via Astrometry, 2026, 12.10x Earth radius, 6038.74x Earth mass, 539.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_131724",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "b287d1f2fafa",
+      "agency": "exo",
+      "ra": 154.7004896,
+      "dec": -66.9536851,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 89703 b — catalog entry updated",
+      "summary": "Orbits HD 89703: discovered via Astrometry, 2026, 12.20x Earth radius, 5085.25x Earth mass, 457.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_89703",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "92074c6afc5d",
+      "agency": "exo",
+      "ra": 63.6352067,
+      "dec": 23.5747366,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 26736 b — catalog entry updated",
+      "summary": "Orbits HD 26736: discovered via Astrometry, 2026, 13.00x Earth radius, 1144.18x Earth mass, 1446.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_26736",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "4c8f40e90ace",
+      "agency": "exo",
+      "ra": 207.130771,
+      "dec": -55.6152255,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 120056 b — catalog entry updated",
+      "summary": "Orbits HD 120056: discovered via Astrometry, 2026, 12.50x Earth radius, 3178.28x Earth mass, 324.5-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_120056",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
+      "tags": [
+        "Astrometry"
       ]
     },
     {
@@ -50,23 +92,37 @@
       "title": "KMT-2022-BLG-1818L c — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
       "tags": [
         "Microlensing"
       ]
     },
     {
-      "id": "7098d3057130",
+      "id": "5b4ff99e6aa4",
       "agency": "exo",
-      "ra": 171.8440734,
-      "dec": 68.1810449,
+      "ra": 83.0488162,
+      "dec": -44.6745698,
       "source": "NASA Exoplanet Archive",
-      "title": "TIC 153919886 b — catalog entry updated",
-      "summary": "Orbits TIC 153919886: discovered via Transit, 2026, 2.71x Earth radius, 7.78x Earth mass, 2.1-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TIC_153919886",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
+      "title": "TOI-7550 b — catalog entry updated",
+      "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
       "tags": [
         "Transit"
+      ]
+    },
+    {
+      "id": "6ba8d45b5801",
+      "agency": "exo",
+      "ra": 315.771922,
+      "dec": -19.3213554,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 200297 b — catalog entry updated",
+      "summary": "Orbits HD 200297: discovered via Astrometry, 2026, 13.60x Earth radius, 444.96x Earth mass, 1651.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_200297",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
+      "tags": [
+        "Astrometry"
       ]
     },
     {
@@ -78,23 +134,9 @@
       "title": "KMT-2022-BLG-2076L b — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
       "tags": [
         "Microlensing"
-      ]
-    },
-    {
-      "id": "7d566f155b58",
-      "agency": "exo",
-      "ra": 200.2443854,
-      "dec": 34.2776644,
-      "source": "NASA Exoplanet Archive",
-      "title": "GJ 508.2 b — catalog entry updated",
-      "summary": "Orbits GJ 508.2: discovered via Radial Velocity, 2025, 587.98x Earth mass, 5300.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ_508.2",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
-      "tags": [
-        "Radial Velocity"
       ]
     },
     {
@@ -106,35 +148,21 @@
       "title": "KMT-2023-BLG-0469L b — catalog entry updated",
       "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
       "tags": [
         "Microlensing"
       ]
     },
     {
-      "id": "b414b5372466",
+      "id": "168b3ad5f4ad",
       "agency": "exo",
-      "ra": 272.4713333,
-      "dec": -29.7622111,
+      "ra": 274.283375,
+      "dec": -26.3596389,
       "source": "NASA Exoplanet Archive",
-      "title": "KMT-2019-BLG-1367L b — catalog entry updated",
-      "summary": "Orbits KMT-2019-BLG-1367L: discovered via Microlensing, 2023, 1.85x Earth radius, 4.08x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2019-BLG-1367L",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "6a7b3cfbbf2d",
-      "agency": "exo",
-      "ra": 268.962375,
-      "dec": -31.817,
-      "source": "NASA Exoplanet Archive",
-      "title": "OGLE-2018-BLG-1647L b — catalog entry updated",
-      "summary": "Orbits OGLE-2018-BLG-1647L: discovered via Microlensing, 2022, 13.80x Earth radius, 308.29x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1647L",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
+      "title": "KMT-2018-BLG-1743L b — catalog entry updated",
+      "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
       "tags": [
         "Microlensing"
       ]
@@ -148,37 +176,9 @@
       "title": "Kepler-1711 b — catalog entry updated",
       "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
       "tags": [
         "Transit"
-      ]
-    },
-    {
-      "id": "168b3ad5f4ad",
-      "agency": "exo",
-      "ra": 274.283375,
-      "dec": -26.3596389,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2018-BLG-1743L b — catalog entry updated",
-      "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "f37132a420ee",
-      "agency": "exo",
-      "ra": 265.743417,
-      "dec": -25.5739167,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2019-BLG-1339L b — catalog entry updated",
-      "summary": "Orbits KMT-2019-BLG-1339L: discovered via Microlensing, 2020, 13.70x Earth radius, 397.00x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2019-BLG-1339L",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
-      "tags": [
-        "Microlensing"
       ]
     },
     {
@@ -190,7 +190,7 @@
       "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
       "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
       "tags": [
         "Microlensing"
       ]
@@ -204,7 +204,7 @@
       "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
       "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
       "tags": [
         "Microlensing"
       ]
@@ -218,9 +218,36 @@
       "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
       "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
-      "publishedAt": "2026-12-17T12:32:39.172Z",
+      "publishedAt": "2026-12-17T21:51:34.782Z",
       "tags": [
         "Microlensing"
+      ]
+    },
+    {
+      "id": "c2ad49231e8f",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Northern Coalsack Nebula",
+      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the r…",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "publishedAt": "2026-12-17T17:13:58.000Z",
+      "tags": [
+        "Nebulae"
+      ]
+    },
+    {
+      "id": "6647ef55655b",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surfa…",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "publishedAt": "2026-12-17T16:52:46.000Z",
+      "tags": [
+        "General",
+        "Artemis",
+        "Humans in Space",
+        "Moon Base"
       ]
     },
     {
@@ -559,38 +586,6 @@
       ]
     },
     {
-      "id": "b1c23290e0d8",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA’s Hubble Catches an Exploding Star",
-      "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-      "publishedAt": "2026-12-16T13:06:22.000Z",
-      "tags": [
-        "Astrophysics",
-        "Astrophysics Division",
-        "Galaxies",
-        "Goddard Space Flight Center",
-        "Hubble Space Telescope",
-        "Spiral Galaxies",
-        "Stars",
-        "Supernovae",
-        "The Universe"
-      ]
-    },
-    {
-      "id": "1280a99062ae",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-      "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professi…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-      "publishedAt": "2026-12-16T05:05:00.000Z",
-      "tags": [
-        "APOD"
-      ]
-    },
-    {
       "id": "10738703c49c",
       "agency": "eso",
       "source": "ESO press releases",
@@ -635,7 +630,7 @@
       "agency": "esa",
       "source": "ESA/Hubble news",
       "title": "Science Release: Suspected second-generation planet solves Hubble cold case",
-      "summary": "For more than a quarter century, unidentified chemical signatures from a white dwarf star have laid dormant in the archive of the NASA/ESA Hubble Space Telescope, until diligent sleuthing by a young astronomer revealed something extraordinary: high amounts of the element niobium, and other unusual chemical abundances,…",
+      "summary": "For more than a quarter century, unidentified chemical signatures from a white dwarf star have lain dormant in the archive of the NASA/ESA Hubble Space Telescope, until diligent sleuthing by a young astronomer revealed something extraordinary: high amounts of the element niobium, and other unusual chemical abundances,…",
       "url": "https://esahubble.org/news/heic2613/",
       "publishedAt": "2026-10-05T15:00:00.000Z",
       "tags": []
