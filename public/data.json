@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:08:14.048Z",
+  "generatedAt": "2026-12-18T21:40:29.219Z",
   "sourceCount": 5,
   "itemCount": 70,
   "errors": [],
@@ -22,7 +22,7 @@
       "title": "KMT-2025-BLG-1160L b — catalog entry updated",
       "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Microlensing"
       ]
@@ -36,7 +36,7 @@
       "title": "HD 131724 b — catalog entry updated",
       "summary": "Orbits HD 131724: discovered via Astrometry, 2026, 12.10x Earth radius, 6038.74x Earth mass, 539.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_131724",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Astrometry"
       ]
@@ -50,7 +50,7 @@
       "title": "HD 89703 b — catalog entry updated",
       "summary": "Orbits HD 89703: discovered via Astrometry, 2026, 12.20x Earth radius, 5085.25x Earth mass, 457.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_89703",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Astrometry"
       ]
@@ -64,7 +64,7 @@
       "title": "HD 26736 b — catalog entry updated",
       "summary": "Orbits HD 26736: discovered via Astrometry, 2026, 13.00x Earth radius, 1144.18x Earth mass, 1446.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_26736",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Astrometry"
       ]
@@ -78,7 +78,7 @@
       "title": "HD 120056 b — catalog entry updated",
       "summary": "Orbits HD 120056: discovered via Astrometry, 2026, 12.50x Earth radius, 3178.28x Earth mass, 324.5-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_120056",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Astrometry"
       ]
@@ -92,7 +92,7 @@
       "title": "KMT-2022-BLG-1818L c — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Microlensing"
       ]
@@ -106,7 +106,7 @@
       "title": "TOI-7550 b — catalog entry updated",
       "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Transit"
       ]
@@ -120,7 +120,7 @@
       "title": "HD 200297 b — catalog entry updated",
       "summary": "Orbits HD 200297: discovered via Astrometry, 2026, 13.60x Earth radius, 444.96x Earth mass, 1651.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_200297",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Astrometry"
       ]
@@ -134,7 +134,7 @@
       "title": "KMT-2022-BLG-2076L b — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Microlensing"
       ]
@@ -148,7 +148,7 @@
       "title": "KMT-2023-BLG-0469L b — catalog entry updated",
       "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Microlensing"
       ]
@@ -162,7 +162,7 @@
       "title": "KMT-2018-BLG-1743L b — catalog entry updated",
       "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Microlensing"
       ]
@@ -176,7 +176,7 @@
       "title": "Kepler-1711 b — catalog entry updated",
       "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Transit"
       ]
@@ -190,7 +190,7 @@
       "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
       "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Microlensing"
       ]
@@ -204,7 +204,7 @@
       "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
       "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Microlensing"
       ]
@@ -218,9 +218,138 @@
       "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
       "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
-      "publishedAt": "2026-12-18T12:07:55.849Z",
+      "publishedAt": "2026-12-18T21:40:16.844Z",
       "tags": [
         "Microlensing"
+      ]
+    },
+    {
+      "id": "49192e3bcbb2",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit o…",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "publishedAt": "2026-12-18T20:21:49.000Z",
+      "tags": [
+        "Research and Technology Mission Directorate",
+        "General",
+        "Glenn Research Center",
+        "Marshall Space Flight Center",
+        "Space Technology Mission Directorate",
+        "Technology",
+        "Technology for Space Travel"
+      ]
+    },
+    {
+      "id": "51ed0d5ecf9a",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward inco…",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "publishedAt": "2026-12-18T19:22:10.000Z",
+      "tags": [
+        "Aeronautics",
+        "Ames Research Center",
+        "Armstrong Flight Research Center",
+        "Glenn Research Center",
+        "Research and Technology Mission Directorate"
+      ]
+    },
+    {
+      "id": "721a690e87ab",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Space Station Festivities",
+      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "publishedAt": "2026-12-18T17:10:13.000Z",
+      "tags": [
+        "International Space Station (ISS)"
+      ]
+    },
+    {
+      "id": "ed5c71733373",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecra…",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "publishedAt": "2026-12-18T16:56:28.000Z",
+      "tags": []
+    },
+    {
+      "id": "f2024043651c",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "EIC: Earth Science Technology Office",
+      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore…",
+      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "a2882a89d3af",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase p…",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "publishedAt": "2026-12-18T15:42:24.000Z",
+      "tags": [
+        "NASA Innovative Advanced Concepts (NIAC) Program",
+        "Research and Technology Mission Directorate",
+        "Space Technology Mission Directorate",
+        "Technology"
+      ]
+    },
+    {
+      "id": "9d876c240ddd",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-…",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "publishedAt": "2026-12-18T15:27:54.000Z",
+      "tags": [
+        "NIAC Studies"
+      ]
+    },
+    {
+      "id": "fd7e4a67240a",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions…",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+      "publishedAt": "2026-12-18T15:26:35.000Z",
+      "tags": [
+        "NIAC Studies"
+      ]
+    },
+    {
+      "id": "630e495de361",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science wi…",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "publishedAt": "2026-12-18T15:23:15.000Z",
+      "tags": [
+        "NASA Innovative Advanced Concepts (NIAC) Program"
+      ]
+    },
+    {
+      "id": "153c48c22695",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "LEAP: Legged Exploration Across the Plume",
+      "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for…",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+      "publishedAt": "2026-12-18T15:22:51.000Z",
+      "tags": [
+        "NASA Innovative Advanced Concepts (NIAC) Program"
       ]
     },
     {
@@ -231,59 +360,6 @@
       "summary": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At…",
       "url": "https://www.eso.org/public/news/eso2616/",
       "publishedAt": "2026-12-18T11:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "7ac3820801da",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Perseverance Update: The Martian Graffiti Artist",
-      "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater i…",
-      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-      "publishedAt": "2026-12-18T06:12:30.000Z",
-      "tags": []
-    },
-    {
-      "id": "3c8f20c79299",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-      "summary": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-      "publishedAt": "2026-12-18T05:05:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "16e190267dbc",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "A Gold View of the Blue Planet",
-      "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-      "publishedAt": "2026-12-18T05:01:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "196fbe7aa7a3",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost,…",
-      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "publishedAt": "2026-12-17T23:11:51.000Z",
-      "tags": [
-        "Moon Base",
-        "Johnson Space Center"
-      ]
-    },
-    {
-      "id": "a24f077cf66c",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been m…",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-      "publishedAt": "2026-12-17T22:05:52.000Z",
       "tags": []
     },
     {
@@ -497,18 +573,6 @@
       "tags": []
     },
     {
-      "id": "c2ad49231e8f",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Northern Coalsack Nebula",
-      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the r…",
-      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-      "publishedAt": "2026-12-17T17:13:58.000Z",
-      "tags": [
-        "Nebulae"
-      ]
-    },
-    {
       "id": "f3e3cd5034a3",
       "agency": "arxiv",
       "source": "arXiv astro-ph (new submissions)",
@@ -529,21 +593,6 @@
       "tags": []
     },
     {
-      "id": "6647ef55655b",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surfa…",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "publishedAt": "2026-12-17T16:52:46.000Z",
-      "tags": [
-        "General",
-        "Artemis",
-        "Humans in Space",
-        "Moon Base"
-      ]
-    },
-    {
       "id": "38b39e996d29",
       "agency": "arxiv",
       "source": "arXiv astro-ph (new submissions)",
@@ -561,36 +610,6 @@
       "summary": "We present a study of high-$z$ galaxies using commissioning imaging and grism spectroscopy from the Nancy Grace Roman Space Telescope in the Abell 3128, EDF-N, and COSMOS fields, covering 1.156 deg$^2$, supplemented by Euclid DR1 and other ancillary data. We select galaxies at $z\\sim5-10$ using F062 to F158 dropouts an…",
       "url": "https://arxiv.org/abs/2612.29068v1",
       "publishedAt": "2026-12-17T16:24:17.000Z",
-      "tags": []
-    },
-    {
-      "id": "a424d72a9e68",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "publishedAt": "2026-12-17T05:05:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "f6bcb487265c",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Terra’s Parting Shot",
-      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "a0926a337270",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover.…",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "publishedAt": "2026-12-16T23:03:19.000Z",
       "tags": []
     },
     {
