@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:27:39.108Z",
+  "generatedAt": "2026-12-21T14:30:01.763Z",
   "sourceCount": 5,
   "itemCount": 45,
   "errors": [
@@ -27,7 +27,7 @@
       "title": "KMT-2025-BLG-1160L b — catalog entry updated",
       "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Microlensing"
       ]
@@ -41,7 +41,7 @@
       "title": "HD 131724 b — catalog entry updated",
       "summary": "Orbits HD 131724: discovered via Astrometry, 2026, 12.10x Earth radius, 6038.74x Earth mass, 539.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_131724",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Astrometry"
       ]
@@ -55,7 +55,7 @@
       "title": "HD 89703 b — catalog entry updated",
       "summary": "Orbits HD 89703: discovered via Astrometry, 2026, 12.20x Earth radius, 5085.25x Earth mass, 457.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_89703",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Astrometry"
       ]
@@ -69,7 +69,7 @@
       "title": "HD 26736 b — catalog entry updated",
       "summary": "Orbits HD 26736: discovered via Astrometry, 2026, 13.00x Earth radius, 1144.18x Earth mass, 1446.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_26736",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Astrometry"
       ]
@@ -83,7 +83,7 @@
       "title": "HD 120056 b — catalog entry updated",
       "summary": "Orbits HD 120056: discovered via Astrometry, 2026, 12.50x Earth radius, 3178.28x Earth mass, 324.5-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_120056",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Astrometry"
       ]
@@ -97,7 +97,7 @@
       "title": "KMT-2022-BLG-1818L c — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Microlensing"
       ]
@@ -111,7 +111,7 @@
       "title": "TOI-7550 b — catalog entry updated",
       "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Transit"
       ]
@@ -125,7 +125,7 @@
       "title": "HD 200297 b — catalog entry updated",
       "summary": "Orbits HD 200297: discovered via Astrometry, 2026, 13.60x Earth radius, 444.96x Earth mass, 1651.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_200297",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Astrometry"
       ]
@@ -139,7 +139,7 @@
       "title": "KMT-2022-BLG-2076L b — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Microlensing"
       ]
@@ -153,7 +153,7 @@
       "title": "KMT-2023-BLG-0469L b — catalog entry updated",
       "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Microlensing"
       ]
@@ -167,7 +167,7 @@
       "title": "KMT-2018-BLG-1743L b — catalog entry updated",
       "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Microlensing"
       ]
@@ -181,7 +181,7 @@
       "title": "Kepler-1711 b — catalog entry updated",
       "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Transit"
       ]
@@ -195,7 +195,7 @@
       "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
       "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Microlensing"
       ]
@@ -209,7 +209,7 @@
       "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
       "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Microlensing"
       ]
@@ -223,10 +223,20 @@
       "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
       "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
-      "publishedAt": "2026-12-21T04:27:10.704Z",
+      "publishedAt": "2026-12-21T14:29:19.203Z",
       "tags": [
         "Microlensing"
       ]
+    },
+    {
+      "id": "ac9e7a335667",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professi…",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "publishedAt": "2026-12-21T05:05:00.000Z",
+      "tags": []
     },
     {
       "id": "eea94a2c58bf",
@@ -343,21 +353,6 @@
       "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
       "publishedAt": "2026-12-18T16:00:00.000Z",
       "tags": []
-    },
-    {
-      "id": "a2882a89d3af",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase p…",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-      "publishedAt": "2026-12-18T15:42:24.000Z",
-      "tags": [
-        "NASA Innovative Advanced Concepts (NIAC) Program",
-        "Research and Technology Mission Directorate",
-        "Space Technology Mission Directorate",
-        "Technology"
-      ]
     },
     {
       "id": "81fc97f60ea7",
