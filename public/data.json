@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T14:30:01.763Z",
+  "generatedAt": "2026-12-22T00:08:52.635Z",
   "sourceCount": 5,
-  "itemCount": 45,
+  "itemCount": 60,
   "errors": [
     {
-      "source": "arXiv astro-ph (new submissions)",
-      "message": "Request timed out after 15000ms"
+      "source": "NASA breaking news",
+      "message": "Status code 429"
     }
   ],
   "apod": {
@@ -19,20 +19,6 @@
   },
   "items": [
     {
-      "id": "3bdca93ffce1",
-      "agency": "exo",
-      "ra": 268.8604583,
-      "dec": -30.7249194,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2025-BLG-1160L b — catalog entry updated",
-      "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
       "id": "fc2fe505a496",
       "agency": "exo",
       "ra": 223.5745925,
@@ -41,7 +27,7 @@
       "title": "HD 131724 b — catalog entry updated",
       "summary": "Orbits HD 131724: discovered via Astrometry, 2026, 12.10x Earth radius, 6038.74x Earth mass, 539.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_131724",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Astrometry"
       ]
@@ -55,7 +41,7 @@
       "title": "HD 89703 b — catalog entry updated",
       "summary": "Orbits HD 89703: discovered via Astrometry, 2026, 12.20x Earth radius, 5085.25x Earth mass, 457.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_89703",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Astrometry"
       ]
@@ -69,7 +55,7 @@
       "title": "HD 26736 b — catalog entry updated",
       "summary": "Orbits HD 26736: discovered via Astrometry, 2026, 13.00x Earth radius, 1144.18x Earth mass, 1446.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_26736",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Astrometry"
       ]
@@ -83,7 +69,7 @@
       "title": "HD 120056 b — catalog entry updated",
       "summary": "Orbits HD 120056: discovered via Astrometry, 2026, 12.50x Earth radius, 3178.28x Earth mass, 324.5-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_120056",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Astrometry"
       ]
@@ -97,7 +83,7 @@
       "title": "KMT-2022-BLG-1818L c — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Microlensing"
       ]
@@ -111,7 +97,7 @@
       "title": "TOI-7550 b — catalog entry updated",
       "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Transit"
       ]
@@ -125,7 +111,7 @@
       "title": "HD 200297 b — catalog entry updated",
       "summary": "Orbits HD 200297: discovered via Astrometry, 2026, 13.60x Earth radius, 444.96x Earth mass, 1651.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_200297",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Astrometry"
       ]
@@ -139,7 +125,7 @@
       "title": "KMT-2022-BLG-2076L b — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Microlensing"
       ]
@@ -153,7 +139,7 @@
       "title": "KMT-2023-BLG-0469L b — catalog entry updated",
       "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Microlensing"
       ]
@@ -167,7 +153,7 @@
       "title": "KMT-2018-BLG-1743L b — catalog entry updated",
       "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Microlensing"
       ]
@@ -181,7 +167,7 @@
       "title": "Kepler-1711 b — catalog entry updated",
       "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Transit"
       ]
@@ -195,7 +181,7 @@
       "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
       "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Microlensing"
       ]
@@ -209,7 +195,7 @@
       "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
       "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Microlensing"
       ]
@@ -223,135 +209,273 @@
       "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
       "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
-      "publishedAt": "2026-12-21T14:29:19.203Z",
+      "publishedAt": "2026-12-22T00:08:41.236Z",
       "tags": [
         "Microlensing"
       ]
     },
     {
-      "id": "ac9e7a335667",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professi…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-      "publishedAt": "2026-12-21T05:05:00.000Z",
+      "id": "3bdca93ffce1",
+      "agency": "exo",
+      "ra": 268.8604583,
+      "dec": -30.7249194,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2025-BLG-1160L b — catalog entry updated",
+      "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
+      "publishedAt": "2026-12-22T00:08:41.235Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "8c6a02d09221",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Stasis in the string landscape",
+      "summary": "A population of non-relativistic particles in the early universe may be expected to either decay away or eventually dominate over radiation. Towers of states becoming light at large field distances in string compactifications admit a different possibility. A populated tower can drive the evolution of the modulus contro…",
+      "url": "https://arxiv.org/abs/2612.31355v1",
+      "publishedAt": "2026-12-18T18:58:09.000Z",
       "tags": []
     },
     {
-      "id": "eea94a2c58bf",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "publishedAt": "2026-12-20T05:05:00.000Z",
+      "id": "97c0627cd7e9",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations",
+      "summary": "Primordial non-Gaussianities offer a unique window into the dynamics of inflation. Interactions with additional fields can induce dissipation and noise, leaving distinctive imprints on the primordial bispectrum. Even weak dissipation can produce a pronounced enhancement near folded triangle configurations. We develop a…",
+      "url": "https://arxiv.org/abs/2612.31351v1",
+      "publishedAt": "2026-12-18T18:55:27.000Z",
       "tags": []
     },
     {
-      "id": "74ab0f7bf73c",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-      "publishedAt": "2026-12-19T05:05:00.000Z",
+      "id": "25a93665f3f6",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Determination of Bubble Wall Velocity from Entropy Production",
+      "summary": "The terminal bubble wall velocity is a key input for predicting the cosmological signatures of first-order phase transitions, but its first-principles determination requires solving the scalar field equation of motion coupled to the Boltzmann equations of the plasma. We generalize the local thermal equilibrium (LTE) ap…",
+      "url": "https://arxiv.org/abs/2612.31337v1",
+      "publishedAt": "2026-12-18T18:50:58.000Z",
       "tags": []
     },
     {
-      "id": "5e09d106f59b",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, parti…",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "publishedAt": "2026-12-19T03:21:02.000Z",
-      "tags": [
-        "Revolutionary Vertical Lift Technology",
-        "Advanced Air Vehicles Program",
-        "Aeronautics Research Mission Directorate"
-      ]
+      "id": "ed034f657841",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4",
+      "summary": "Recent measurements of the Milky Way rotation curve from giant stars suggest a steep decline beyond 19 kpc, with important implications for the mass of the Galactic halo. I aim to measure the circular velocity curve of the Milky Way out to the largest Galactocentric radii accessible with classical Cepheids in Gaia DR4…",
+      "url": "https://arxiv.org/abs/2612.31334v1",
+      "publishedAt": "2026-12-18T18:49:59.000Z",
+      "tags": []
     },
     {
-      "id": "ad3cfad87fc2",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research…",
-      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "publishedAt": "2026-12-18T23:22:21.000Z",
-      "tags": [
-        "Small Spacecraft Technology Program"
-      ]
+      "id": "86917f3f8259",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
+      "summary": "We present the first dedicated search for pulsar auto- and cross-correlations induced by ultralight axion-like dark matter (ALDM) in timing, using the third data release of the Parkes Pulsar Timing Array (PTA) program. Pulsar correlations capture the spatial and temporal coherence of the macroscopic ALDM wave field, of…",
+      "url": "https://arxiv.org/abs/2612.31329v1",
+      "publishedAt": "2026-12-18T18:48:14.000Z",
+      "tags": []
     },
     {
-      "id": "49192e3bcbb2",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit o…",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-      "publishedAt": "2026-12-18T20:21:49.000Z",
-      "tags": [
-        "Research and Technology Mission Directorate",
-        "General",
-        "Glenn Research Center",
-        "Marshall Space Flight Center",
-        "Space Technology Mission Directorate",
-        "Technology",
-        "Technology for Space Travel"
-      ]
+      "id": "fd0a278cff94",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Efficient and Accurate Galaxy Catalogs with Massless Aggregation Particles (MAPs)",
+      "summary": "Modern state-of-the-art surveys will allow us to map the large-scale distribution of galaxies with high precision in vast volumes of the universe. However, analysis of the data from these missions will depend on cosmological simulations that are free of the trans-halo ($\\lesssim 2 \\;{h^{-1}\\mathrm{Mpc}}$) scale systema…",
+      "url": "https://arxiv.org/abs/2612.31326v1",
+      "publishedAt": "2026-12-18T18:47:28.000Z",
+      "tags": []
     },
     {
-      "id": "51ed0d5ecf9a",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Takes Quantum Communications to Skies",
-      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward inco…",
-      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "publishedAt": "2026-12-18T19:22:10.000Z",
-      "tags": [
-        "Aeronautics",
-        "Advanced Air Vehicles Program",
-        "Aeronautics Research Mission Directorate",
-        "Ames Research Center",
-        "Armstrong Flight Research Center",
-        "Flight Demonstrations and Capabilities",
-        "Glenn Research Center",
-        "Integrated Aviation Systems Program",
-        "Research and Technology Mission Directorate"
-      ]
+      "id": "aa42930ab6f7",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Halo dynamics around umbilic filaments: dependence on filament size and formation time",
+      "summary": "The angular momentum of dark matter haloes is closely linked to the large-scale structure in which they form, yet the role of filament properties is hard to isolate in standard simulations. We study how the kinematics, spin, shape and orientation of haloes depend on the size and collapse time of the surrounding filamen…",
+      "url": "https://arxiv.org/abs/2612.31253v1",
+      "publishedAt": "2026-12-18T18:10:44.000Z",
+      "tags": []
     },
     {
-      "id": "721a690e87ab",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Space Station Festivities",
-      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "id": "1f6ecade9608",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Fundamental Scaling Laws Between Convection Zone and Coronal Currents in Solar Active Regions",
+      "summary": "Electric currents in the convection zone and corona shape the magnetic structure of the solar atmosphere, heat the plasma and power explosive phenomena such as solar flares, filament eruptions and coronal mass ejections. However, the origin of coronal currents in active regions and their relationship to convection zone…",
+      "url": "https://arxiv.org/abs/2612.31251v1",
+      "publishedAt": "2026-12-18T18:07:31.000Z",
+      "tags": []
+    },
+    {
+      "id": "ad327cc03a7a",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "A practical approach to power-law elliptical multipole perturbations in strong gravitational lensing",
+      "summary": "Galaxy-scale strong lenses are commonly approximated by elliptical mass distributions, although deviations from elliptical isodensity contours can affect the observed lensed images and the inferred lens parameters. Such deviations can arise from asymmetries in the stellar and dark matter distributions, as well as from…",
+      "url": "https://arxiv.org/abs/2612.31250v1",
+      "publishedAt": "2026-12-18T18:07:20.000Z",
+      "tags": []
+    },
+    {
+      "id": "c7759405d44c",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Evolving X-ray Foreground Absorption and Synchrotron Self-Absorption in the First Two Pulses of GRB 250704B",
+      "summary": "GRB~250704B exhibited two gamma-ray pulses during its initial prompt emission, but only the second pulse had a detected soft X-ray counterpart. Extrapolating the Pulse~1 gamma-ray spectrum into soft X-rays overpredicts the observational upper limits. We investigate evolving foreground absorption and synchrotron self-ab…",
+      "url": "https://arxiv.org/abs/2612.31240v1",
+      "publishedAt": "2026-12-18T18:03:57.000Z",
+      "tags": []
+    },
+    {
+      "id": "4bfd84e8d77d",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "An analytic model of the vortex coronagraph",
+      "summary": "Context: The vortex coronagraph is a candidate for future exoplanet imaging missions such as the Habitable Worlds Observatory. Its theory and its numerical simulation are delicate because the light goes through the focal plane, where the ideal phase mask is singular at the centre and infinite in extent. Aims: My object…",
+      "url": "https://arxiv.org/abs/2612.31235v1",
+      "publishedAt": "2026-12-18T17:58:51.000Z",
+      "tags": []
+    },
+    {
+      "id": "165624f91a09",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "From galaxy to PDF shapes: Systematics in the joint weak lensing - galaxy clustering PDF",
+      "summary": "One-point statistics capture key non-Gaussian information from weak lensing, and their combination with galaxy clustering offers a powerful way to jointly constrain cosmology and galaxy bias. Realising this potential requires accurate modelling of systematic effects such as shape noise, mass-mapping reconstruction, int…",
+      "url": "https://arxiv.org/abs/2612.31232v1",
+      "publishedAt": "2026-12-18T17:57:52.000Z",
+      "tags": []
+    },
+    {
+      "id": "6f78d343b9a4",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Gauge-field production in hybrid inflation with kinetic coupling",
+      "summary": "We study the production of an Abelian gauge field kinetically coupled to both the inflaton and the waterfall field of hybrid inflation through an exponential coupling function. We describe the backreaction of the produced field within the gradient expansion formalism and cross-check it against the mode-by-mode solution…",
+      "url": "https://arxiv.org/abs/2612.31229v1",
+      "publishedAt": "2026-12-18T17:56:39.000Z",
+      "tags": []
+    },
+    {
+      "id": "5533206477e1",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The anatomy of the multipolar planetary nebula NGC 2440: a JWST/NIRCam imaging study",
+      "summary": "We present a JWST/NIRCam imaging study of near-IR Br$α$, [Fe II], H$_2$, and PAH emission from the much-scrutinized multipolar planetary nebula (PN) NGC 2440. The images reveal, in vivid detail, the main structural components of NGC 2440. These components consist of a molecule- and dust-rich core region, featuring a fr…",
+      "url": "https://arxiv.org/abs/2612.31214v1",
+      "publishedAt": "2026-12-18T17:42:55.000Z",
+      "tags": []
+    },
+    {
+      "id": "d1d4ed6c5dd2",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Rule of thumb for tensor perturbations from generic sources during inflation",
+      "summary": "We consider gravitational waves (GWs) induced during cosmic inflation by a generic source of anisotropic stress. Usually, the GW spectrum requires an involved, model-specific computation. We show that it is captured by a simple rule of thumb, $\\mathcal{P}_h(k)\\simeq 96\\,\\langleβα\\rangle_k^2$, where the brackets denote…",
+      "url": "https://arxiv.org/abs/2612.31199v1",
+      "publishedAt": "2026-12-18T17:34:53.000Z",
+      "tags": []
+    },
+    {
+      "id": "61d8c1aaa407",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Black hole spectroscopy: beyond quasinormal modes",
+      "summary": "This paper shows that black-hole ringdown --- the final stage of a merger, where the gravitational-wave frequency can be described in terms of the remnant --- starts $\\sim 10M - 15M$ before the peak strain. The early part of the ringdown contains a prompt, direct wave alongside the quasinormal modes (QNMs). By includin…",
+      "url": "https://arxiv.org/abs/2612.31193v1",
+      "publishedAt": "2026-12-18T17:25:06.000Z",
+      "tags": []
+    },
+    {
+      "id": "8392fa03eb69",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "A unified reanalysis of cosmic shear from Stage III surveys: understanding intrinsic alignment model preferences",
+      "summary": "We present a unified analysis of real-space cosmic shear measurements from three contemporary galaxy imaging surveys: DES Y3, KiDS-Legacy and HSC Y3. We develop and validate an analysis framework for comparing these data, including consistent modelling, priors and derivation of scale cuts. Using this framework, we comp…",
+      "url": "https://arxiv.org/abs/2612.31178v1",
+      "publishedAt": "2026-12-18T17:17:55.000Z",
+      "tags": []
+    },
+    {
+      "id": "ea0bed4ead2f",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Multi-modal Ensemble Machine Learning Frameworks for High-Energy Solar Energetic Particle Event Classification",
+      "summary": "High-energy solar energetic particle (SEP) events pose substantial risks to space exploration infrastructure. Accurately predicting SEP events remains a challenge in space weather forecasting. In this work, we extended an end-to-end ensemble machine learning framework to predict approximately 100 MeV SEP events, using…",
+      "url": "https://arxiv.org/abs/2612.31177v1",
+      "publishedAt": "2026-12-18T17:17:43.000Z",
+      "tags": []
+    },
+    {
+      "id": "ad299d07de25",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Impact of Individual Astrophysical Constraints on Bayesian Inference of Bosonic Dark Matter in Neutron Stars",
+      "summary": "We investigate how individual astrophysical constraints shape the inferred properties of self-interacting bosonic dark matter (DM) in neutron stars and how DM affects the inference of the nuclear symmetry-energy slope $L_{\\rm sym}$ and skewness parameter $Q_{\\rm sat}$. Extending our previous Bayesian analysis over a se…",
+      "url": "https://arxiv.org/abs/2612.31166v1",
       "publishedAt": "2026-12-18T17:10:13.000Z",
-      "tags": [
-        "International Space Station (ISS)"
-      ]
-    },
-    {
-      "id": "ed5c71733373",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecra…",
-      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-      "publishedAt": "2026-12-18T16:56:28.000Z",
       "tags": []
     },
     {
-      "id": "f2024043651c",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "EIC: Earth Science Technology Office",
-      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore…",
-      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "id": "8171354bb129",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Tidal disruption events as probes of supermassive black-hole binarity: the case of AT2018fyk",
+      "summary": "Tidal disruption events (TDEs) can probe the quiescent black hole population in galactic nuclei. Some of these should be black hole binaries deriving from recent galaxy mergers, and a potential observational diagnostic is a mismatch between the black-hole mass inferred from a disc-dominated X-ray spectrum and that expe…",
+      "url": "https://arxiv.org/abs/2612.31160v1",
+      "publishedAt": "2026-12-18T17:08:07.000Z",
+      "tags": []
+    },
+    {
+      "id": "6a54217dcc1a",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits",
+      "summary": "We present an ALMA census of the [OIII]88$μ$m and/or [CII]158$μ$m emission lines from 74 galaxies at $z=4-14$, including 18 UV-luminous galaxies at $z=5.8-6.3$ newly observed in the SERENADE program. Both $L_\\mathrm{[CII]}$ and $L_\\mathrm{[OIII]}$ increase with the total (UV+infrared) star formation rate (SFR), but fal…",
+      "url": "https://arxiv.org/abs/2612.31147v1",
+      "publishedAt": "2026-12-18T16:54:18.000Z",
+      "tags": []
+    },
+    {
+      "id": "b47dc5295d30",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Cosmological parameters measurements with very-high energy gamma rays",
+      "summary": "The extragalactic background light (EBL), the sum of all emissions from astrophysical objects since the cosmic dark ages, can act as a target photon field for very-high energy (VHE; $E > 100$ GeV) $γ$-rays. In this talk, we present the possible measurements enabled by this interaction, spanning both particle physics an…",
+      "url": "https://arxiv.org/abs/2612.31143v1",
+      "publishedAt": "2026-12-18T16:51:40.000Z",
+      "tags": []
+    },
+    {
+      "id": "1e7d6cda99e4",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "An upper bound on soft gravitational wave emission from the early Universe thermal plasma",
+      "summary": "There has been significant progress in the computation of the cosmic gravitational wave background (CGWB) emitted by the standard model (SM) plasma. For every additional degree of freedom beyond the SM undergoing scatterings in the early Universe thermal bath, we obtain an upper bound on the soft gravitational radiatio…",
+      "url": "https://arxiv.org/abs/2612.31140v1",
+      "publishedAt": "2026-12-18T16:50:10.000Z",
+      "tags": []
+    },
+    {
+      "id": "f1781363e22e",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Big Bang Nucleosynthesis Constraints on Pseudo-Dirac Neutrinos",
+      "summary": "The nature of neutrino mass is a major open problem and its discovery is crucial in guiding us towards the next Standard Model (SM) of particle physics. In this work, we focus on the possibility that neutrinos are pseudo-Dirac, i.e. the SM neutrinos mix almost maximally with right-handed neutrinos to form pseudo-Dirac…",
+      "url": "https://arxiv.org/abs/2612.31132v1",
+      "publishedAt": "2026-12-18T16:46:10.000Z",
+      "tags": []
+    },
+    {
+      "id": "709d4250f902",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "SN 2026ahvu in NGC 1433: A Type Ia supernova, a 50 mm telescope and a disputed distance",
+      "summary": "SN 2026ahvu, discovered on 2026 November 2 in the barred spiral NGC 1433, is one of the nearest Type Ia supernovae of recent years, peaking near magnitude 12. I present five epochs of three-channel photometry obtained with a 50 mm Seestar S50 smart telescope from an urban site, calibrated against APASS comparison stars…",
+      "url": "https://arxiv.org/abs/2612.31125v1",
+      "publishedAt": "2026-12-18T16:44:34.000Z",
       "tags": []
     },
     {
