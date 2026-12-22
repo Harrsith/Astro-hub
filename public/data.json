@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:37:52.192Z",
+  "generatedAt": "2026-12-22T22:48:44.898Z",
   "sourceCount": 5,
   "itemCount": 70,
   "errors": [],
@@ -22,7 +22,7 @@
       "title": "KMT-2025-BLG-1160L b — catalog entry updated",
       "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Microlensing"
       ]
@@ -36,7 +36,7 @@
       "title": "HD 131724 b — catalog entry updated",
       "summary": "Orbits HD 131724: discovered via Astrometry, 2026, 12.10x Earth radius, 6038.74x Earth mass, 539.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_131724",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Astrometry"
       ]
@@ -50,7 +50,7 @@
       "title": "HD 89703 b — catalog entry updated",
       "summary": "Orbits HD 89703: discovered via Astrometry, 2026, 12.20x Earth radius, 5085.25x Earth mass, 457.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_89703",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Astrometry"
       ]
@@ -64,7 +64,7 @@
       "title": "HD 26736 b — catalog entry updated",
       "summary": "Orbits HD 26736: discovered via Astrometry, 2026, 13.00x Earth radius, 1144.18x Earth mass, 1446.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_26736",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Astrometry"
       ]
@@ -78,7 +78,7 @@
       "title": "HD 120056 b — catalog entry updated",
       "summary": "Orbits HD 120056: discovered via Astrometry, 2026, 12.50x Earth radius, 3178.28x Earth mass, 324.5-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_120056",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Astrometry"
       ]
@@ -92,7 +92,7 @@
       "title": "KMT-2022-BLG-1818L c — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Microlensing"
       ]
@@ -106,7 +106,7 @@
       "title": "TOI-7550 b — catalog entry updated",
       "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Transit"
       ]
@@ -120,7 +120,7 @@
       "title": "HD 200297 b — catalog entry updated",
       "summary": "Orbits HD 200297: discovered via Astrometry, 2026, 13.60x Earth radius, 444.96x Earth mass, 1651.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_200297",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Astrometry"
       ]
@@ -134,7 +134,7 @@
       "title": "KMT-2022-BLG-2076L b — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Microlensing"
       ]
@@ -148,7 +148,7 @@
       "title": "KMT-2023-BLG-0469L b — catalog entry updated",
       "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Microlensing"
       ]
@@ -162,7 +162,7 @@
       "title": "KMT-2018-BLG-1743L b — catalog entry updated",
       "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Microlensing"
       ]
@@ -176,7 +176,7 @@
       "title": "Kepler-1711 b — catalog entry updated",
       "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Transit"
       ]
@@ -190,7 +190,7 @@
       "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
       "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Microlensing"
       ]
@@ -204,7 +204,7 @@
       "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
       "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Microlensing"
       ]
@@ -218,10 +218,66 @@
       "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
       "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
-      "publishedAt": "2026-12-22T13:37:47.979Z",
+      "publishedAt": "2026-12-22T22:48:42.545Z",
       "tags": [
         "Microlensing"
       ]
+    },
+    {
+      "id": "7f39814c48d0",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec.…",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "publishedAt": "2026-12-22T21:57:06.000Z",
+      "tags": [
+        "Humans in Space",
+        "International Space Station (ISS)"
+      ]
+    },
+    {
+      "id": "672bfcba4e54",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roma…",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "publishedAt": "2026-12-22T20:29:55.000Z",
+      "tags": [
+        "General",
+        "Ames Research Center",
+        "Armstrong Flight Research Center",
+        "Glenn Research Center",
+        "Goddard Institute for Space Studies",
+        "Goddard Space Flight Center",
+        "Human Spaceflight Mission Directorate",
+        "Jet Propulsion Laboratory",
+        "Johnson Space Center",
+        "Katherine Johnson IV and V Facility",
+        "Kennedy Space Center",
+        "Langley Research Center",
+        "Marshall Space Flight Center",
+        "Michoud Assembly Facility",
+        "Mission Support Directorate",
+        "Missions",
+        "NASA Headquarters",
+        "Research and Technology Mission Directorate",
+        "Science Mission Directorate",
+        "Stennis Space Center",
+        "Wallops Flight Facility",
+        "White Sands Test Facility"
+      ]
+    },
+    {
+      "id": "a63d4eb14520",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "publishedAt": "2026-12-22T15:57:10.000Z",
+      "tags": []
     },
     {
       "id": "6c2d31b95e50",
@@ -293,16 +349,6 @@
       "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
       "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
       "publishedAt": "2026-12-21T20:28:21.000Z",
-      "tags": []
-    },
-    {
-      "id": "7ecca652a1ae",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-      "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can a…",
-      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-      "publishedAt": "2026-12-21T20:25:40.000Z",
       "tags": []
     },
     {
@@ -549,21 +595,6 @@
       "tags": []
     },
     {
-      "id": "c2511438a581",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was a…",
-      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-      "publishedAt": "2026-12-21T16:36:57.000Z",
-      "tags": [
-        "Mars Odyssey",
-        "Jet Propulsion Laboratory",
-        "Mars",
-        "Mars Exploration Program"
-      ]
-    },
-    {
       "id": "798e983b90e7",
       "agency": "arxiv",
       "source": "arXiv astro-ph (new submissions)",
@@ -581,16 +612,6 @@
       "summary": "Ultra-heavy dark matter, with masses above 100 TeV, remains an under-explored region of parameter space in indirect dark matter searches. Self-annihilation or decay of these particles may produce very-high-energy gamma rays, motivating observations with instruments optimized at the highest energies. The Dark100 project…",
       "url": "https://arxiv.org/abs/2612.35092v1",
       "publishedAt": "2026-12-21T16:04:45.000Z",
-      "tags": []
-    },
-    {
-      "id": "7d18bd3a050a",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-      "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-      "publishedAt": "2026-12-21T15:00:28.000Z",
       "tags": []
     },
     {
