@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:15:39.055Z",
+  "generatedAt": "2026-12-23T22:38:57.438Z",
   "sourceCount": 5,
   "itemCount": 70,
   "errors": [],
@@ -14,132 +14,6 @@
   },
   "items": [
     {
-      "id": "5b4ff99e6aa4",
-      "agency": "exo",
-      "ra": 83.0488162,
-      "dec": -44.6745698,
-      "source": "NASA Exoplanet Archive",
-      "title": "TOI-7550 b — catalog entry updated",
-      "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
-      "publishedAt": "2026-12-23T13:15:10.697Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "6ba8d45b5801",
-      "agency": "exo",
-      "ra": 315.771922,
-      "dec": -19.3213554,
-      "source": "NASA Exoplanet Archive",
-      "title": "HD 200297 b — catalog entry updated",
-      "summary": "Orbits HD 200297: discovered via Astrometry, 2026, 13.60x Earth radius, 444.96x Earth mass, 1651.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_200297",
-      "publishedAt": "2026-12-23T13:15:10.697Z",
-      "tags": [
-        "Astrometry"
-      ]
-    },
-    {
-      "id": "36fa6b4976fc",
-      "agency": "exo",
-      "ra": 268.051125,
-      "dec": -29.0279306,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2022-BLG-2076L b — catalog entry updated",
-      "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
-      "publishedAt": "2026-12-23T13:15:10.697Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "f5b549301f5f",
-      "agency": "exo",
-      "ra": 269.4067917,
-      "dec": -28.7150611,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2023-BLG-0469L b — catalog entry updated",
-      "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
-      "publishedAt": "2026-12-23T13:15:10.697Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "168b3ad5f4ad",
-      "agency": "exo",
-      "ra": 274.283375,
-      "dec": -26.3596389,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2018-BLG-1743L b — catalog entry updated",
-      "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
-      "publishedAt": "2026-12-23T13:15:10.697Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "636eaede3eb5",
-      "agency": "exo",
-      "ra": 298.1772916,
-      "dec": 42.2370289,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-1711 b — catalog entry updated",
-      "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
-      "publishedAt": "2026-12-23T13:15:10.697Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "3aa7288092c5",
-      "agency": "exo",
-      "ra": 269.014,
-      "dec": -29.0828889,
-      "source": "NASA Exoplanet Archive",
-      "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
-      "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
-      "publishedAt": "2026-12-23T13:15:10.697Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "41ce43ef4f92",
-      "agency": "exo",
-      "ra": 267.8535833,
-      "dec": -29.74225,
-      "source": "NASA Exoplanet Archive",
-      "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
-      "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
-      "publishedAt": "2026-12-23T13:15:10.697Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "4fc4bf09fa92",
-      "agency": "exo",
-      "ra": 263.577917,
-      "dec": -27.14275,
-      "source": "NASA Exoplanet Archive",
-      "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
-      "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
-      "publishedAt": "2026-12-23T13:15:10.697Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
       "id": "3bdca93ffce1",
       "agency": "exo",
       "ra": 268.8604583,
@@ -148,7 +22,7 @@
       "title": "KMT-2025-BLG-1160L b — catalog entry updated",
       "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
-      "publishedAt": "2026-12-23T13:15:10.696Z",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
       "tags": [
         "Microlensing"
       ]
@@ -162,7 +36,7 @@
       "title": "HD 131724 b — catalog entry updated",
       "summary": "Orbits HD 131724: discovered via Astrometry, 2026, 12.10x Earth radius, 6038.74x Earth mass, 539.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_131724",
-      "publishedAt": "2026-12-23T13:15:10.696Z",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
       "tags": [
         "Astrometry"
       ]
@@ -176,7 +50,7 @@
       "title": "HD 89703 b — catalog entry updated",
       "summary": "Orbits HD 89703: discovered via Astrometry, 2026, 12.20x Earth radius, 5085.25x Earth mass, 457.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_89703",
-      "publishedAt": "2026-12-23T13:15:10.696Z",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
       "tags": [
         "Astrometry"
       ]
@@ -190,7 +64,7 @@
       "title": "HD 26736 b — catalog entry updated",
       "summary": "Orbits HD 26736: discovered via Astrometry, 2026, 13.00x Earth radius, 1144.18x Earth mass, 1446.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_26736",
-      "publishedAt": "2026-12-23T13:15:10.696Z",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
       "tags": [
         "Astrometry"
       ]
@@ -204,7 +78,7 @@
       "title": "HD 120056 b — catalog entry updated",
       "summary": "Orbits HD 120056: discovered via Astrometry, 2026, 12.50x Earth radius, 3178.28x Earth mass, 324.5-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_120056",
-      "publishedAt": "2026-12-23T13:15:10.696Z",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
       "tags": [
         "Astrometry"
       ]
@@ -218,9 +92,177 @@
       "title": "KMT-2022-BLG-1818L c — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
-      "publishedAt": "2026-12-23T13:15:10.696Z",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
       "tags": [
         "Microlensing"
+      ]
+    },
+    {
+      "id": "5b4ff99e6aa4",
+      "agency": "exo",
+      "ra": 83.0488162,
+      "dec": -44.6745698,
+      "source": "NASA Exoplanet Archive",
+      "title": "TOI-7550 b — catalog entry updated",
+      "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "6ba8d45b5801",
+      "agency": "exo",
+      "ra": 315.771922,
+      "dec": -19.3213554,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 200297 b — catalog entry updated",
+      "summary": "Orbits HD 200297: discovered via Astrometry, 2026, 13.60x Earth radius, 444.96x Earth mass, 1651.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_200297",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "36fa6b4976fc",
+      "agency": "exo",
+      "ra": 268.051125,
+      "dec": -29.0279306,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2022-BLG-2076L b — catalog entry updated",
+      "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "f5b549301f5f",
+      "agency": "exo",
+      "ra": 269.4067917,
+      "dec": -28.7150611,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2023-BLG-0469L b — catalog entry updated",
+      "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "168b3ad5f4ad",
+      "agency": "exo",
+      "ra": 274.283375,
+      "dec": -26.3596389,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2018-BLG-1743L b — catalog entry updated",
+      "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "636eaede3eb5",
+      "agency": "exo",
+      "ra": 298.1772916,
+      "dec": 42.2370289,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-1711 b — catalog entry updated",
+      "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "3aa7288092c5",
+      "agency": "exo",
+      "ra": 269.014,
+      "dec": -29.0828889,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
+      "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "41ce43ef4f92",
+      "agency": "exo",
+      "ra": 267.8535833,
+      "dec": -29.74225,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
+      "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "4fc4bf09fa92",
+      "agency": "exo",
+      "ra": 263.577917,
+      "dec": -27.14275,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
+      "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
+      "publishedAt": "2026-12-23T22:38:53.098Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "3697408abb7c",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base…",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "publishedAt": "2026-12-23T17:00:09.000Z",
+      "tags": [
+        "MoonFall",
+        "Earth's Moon",
+        "Jet Propulsion Laboratory",
+        "Moon Base"
+      ]
+    },
+    {
+      "id": "8599d398195c",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "publishedAt": "2026-12-23T16:02:41.000Z",
+      "tags": [
+        "Curiosity (Rover)",
+        "Jet Propulsion Laboratory",
+        "Mars",
+        "Mars Exploration Program"
+      ]
+    },
+    {
+      "id": "9a7fbc32d1b1",
+      "agency": "nasa",
+      "source": "NASA breaking news",
+      "title": "Christmas in Low Earth Orbit",
+      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minut…",
+      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "publishedAt": "2026-12-23T15:53:02.000Z",
+      "tags": [
+        "International Space Station (ISS)"
       ]
     },
     {
@@ -228,7 +270,7 @@
       "agency": "nasa",
       "source": "NASA breaking news",
       "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professio…",
+      "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronom…",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
       "publishedAt": "2026-12-23T05:05:00.000Z",
       "tags": []
@@ -561,7 +603,7 @@
       "agency": "nasa",
       "source": "NASA breaking news",
       "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+      "summary": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.…",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
       "publishedAt": "2026-12-22T05:05:00.000Z",
       "tags": []
@@ -575,48 +617,6 @@
       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
       "publishedAt": "2026-12-21T23:43:48.000Z",
       "tags": []
-    },
-    {
-      "id": "bd01c2ae5899",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integrati…",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "publishedAt": "2026-12-21T22:06:50.000Z",
-      "tags": [
-        "Moon Base",
-        "Commercial Lunar Payload Services (CLPS)",
-        "Johnson Space Center"
-      ]
-    },
-    {
-      "id": "902666763456",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, a…",
-      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-      "publishedAt": "2026-12-21T21:27:20.000Z",
-      "tags": [
-        "Artemis 2",
-        "Humans in Space",
-        "Kennedy Space Center"
-      ]
-    },
-    {
-      "id": "717fa5069c5d",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Looks Ahead to Moon Base Mission Control",
-      "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-      "publishedAt": "2026-12-21T21:05:16.000Z",
-      "tags": [
-        "Earth's Moon",
-        "Johnson Space Center",
-        "Moon Base"
-      ]
     },
     {
       "id": "81fc97f60ea7",
