@@ -1,8 +1,13 @@
 {
-  "generatedAt": "2026-12-25T04:58:04.294Z",
+  "generatedAt": "2026-12-25T13:13:47.344Z",
   "sourceCount": 5,
-  "itemCount": 70,
-  "errors": [],
+  "itemCount": 60,
+  "errors": [
+    {
+      "source": "NASA breaking news",
+      "message": "Status code 429"
+    }
+  ],
   "apod": {
     "date": "2026-11-30",
     "explanation": "Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't occur until 2042. Taken from Dhaka, Bangladesh, last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's iconic blue glow. The full Moon captured, known in some cultures as a Beaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon.Tomorrow's picture: open space\t\t\t\t\t\t",
@@ -14,62 +19,6 @@
   },
   "items": [
     {
-      "id": "3bdca93ffce1",
-      "agency": "exo",
-      "ra": 268.8604583,
-      "dec": -30.7249194,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2025-BLG-1160L b — catalog entry updated",
-      "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "fc2fe505a496",
-      "agency": "exo",
-      "ra": 223.5745925,
-      "dec": 32.0169985,
-      "source": "NASA Exoplanet Archive",
-      "title": "HD 131724 b — catalog entry updated",
-      "summary": "Orbits HD 131724: discovered via Astrometry, 2026, 12.10x Earth radius, 6038.74x Earth mass, 539.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_131724",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
-      "tags": [
-        "Astrometry"
-      ]
-    },
-    {
-      "id": "b287d1f2fafa",
-      "agency": "exo",
-      "ra": 154.7004896,
-      "dec": -66.9536851,
-      "source": "NASA Exoplanet Archive",
-      "title": "HD 89703 b — catalog entry updated",
-      "summary": "Orbits HD 89703: discovered via Astrometry, 2026, 12.20x Earth radius, 5085.25x Earth mass, 457.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_89703",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
-      "tags": [
-        "Astrometry"
-      ]
-    },
-    {
-      "id": "92074c6afc5d",
-      "agency": "exo",
-      "ra": 63.6352067,
-      "dec": 23.5747366,
-      "source": "NASA Exoplanet Archive",
-      "title": "HD 26736 b — catalog entry updated",
-      "summary": "Orbits HD 26736: discovered via Astrometry, 2026, 13.00x Earth radius, 1144.18x Earth mass, 1446.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_26736",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
-      "tags": [
-        "Astrometry"
-      ]
-    },
-    {
       "id": "4c8f40e90ace",
       "agency": "exo",
       "ra": 207.130771,
@@ -78,7 +27,7 @@
       "title": "HD 120056 b — catalog entry updated",
       "summary": "Orbits HD 120056: discovered via Astrometry, 2026, 12.50x Earth radius, 3178.28x Earth mass, 324.5-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_120056",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "publishedAt": "2026-12-25T13:13:14.707Z",
       "tags": [
         "Astrometry"
       ]
@@ -92,7 +41,7 @@
       "title": "KMT-2022-BLG-1818L c — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "publishedAt": "2026-12-25T13:13:14.707Z",
       "tags": [
         "Microlensing"
       ]
@@ -106,7 +55,7 @@
       "title": "TOI-7550 b — catalog entry updated",
       "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "publishedAt": "2026-12-25T13:13:14.707Z",
       "tags": [
         "Transit"
       ]
@@ -120,7 +69,7 @@
       "title": "HD 200297 b — catalog entry updated",
       "summary": "Orbits HD 200297: discovered via Astrometry, 2026, 13.60x Earth radius, 444.96x Earth mass, 1651.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_200297",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "publishedAt": "2026-12-25T13:13:14.707Z",
       "tags": [
         "Astrometry"
       ]
@@ -134,7 +83,7 @@
       "title": "KMT-2022-BLG-2076L b — catalog entry updated",
       "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "publishedAt": "2026-12-25T13:13:14.707Z",
       "tags": [
         "Microlensing"
       ]
@@ -148,7 +97,7 @@
       "title": "KMT-2023-BLG-0469L b — catalog entry updated",
       "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "publishedAt": "2026-12-25T13:13:14.707Z",
       "tags": [
         "Microlensing"
       ]
@@ -162,7 +111,7 @@
       "title": "KMT-2018-BLG-1743L b — catalog entry updated",
       "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "publishedAt": "2026-12-25T13:13:14.707Z",
       "tags": [
         "Microlensing"
       ]
@@ -176,7 +125,7 @@
       "title": "Kepler-1711 b — catalog entry updated",
       "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "publishedAt": "2026-12-25T13:13:14.707Z",
       "tags": [
         "Transit"
       ]
@@ -190,7 +139,7 @@
       "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
       "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "publishedAt": "2026-12-25T13:13:14.707Z",
       "tags": [
         "Microlensing"
       ]
@@ -204,7 +153,7 @@
       "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
       "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "publishedAt": "2026-12-25T13:13:14.707Z",
       "tags": [
         "Microlensing"
       ]
@@ -218,10 +167,76 @@
       "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
       "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
-      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "publishedAt": "2026-12-25T13:13:14.707Z",
       "tags": [
         "Microlensing"
       ]
+    },
+    {
+      "id": "3bdca93ffce1",
+      "agency": "exo",
+      "ra": 268.8604583,
+      "dec": -30.7249194,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2025-BLG-1160L b — catalog entry updated",
+      "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
+      "publishedAt": "2026-12-25T13:13:14.706Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "fc2fe505a496",
+      "agency": "exo",
+      "ra": 223.5745925,
+      "dec": 32.0169985,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 131724 b — catalog entry updated",
+      "summary": "Orbits HD 131724: discovered via Astrometry, 2026, 12.10x Earth radius, 6038.74x Earth mass, 539.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_131724",
+      "publishedAt": "2026-12-25T13:13:14.706Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "b287d1f2fafa",
+      "agency": "exo",
+      "ra": 154.7004896,
+      "dec": -66.9536851,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 89703 b — catalog entry updated",
+      "summary": "Orbits HD 89703: discovered via Astrometry, 2026, 12.20x Earth radius, 5085.25x Earth mass, 457.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_89703",
+      "publishedAt": "2026-12-25T13:13:14.706Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "92074c6afc5d",
+      "agency": "exo",
+      "ra": 63.6352067,
+      "dec": 23.5747366,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 26736 b — catalog entry updated",
+      "summary": "Orbits HD 26736: discovered via Astrometry, 2026, 13.00x Earth radius, 1144.18x Earth mass, 1446.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_26736",
+      "publishedAt": "2026-12-25T13:13:14.706Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "fe0057b490be",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Discovery of Possibly Resonant Quasi Periodic Oscillations Using the XMM-Newton Observatory Data of Dwarf Nova Z Cha in Quiescence",
+      "summary": "I present a study of broadband noise and quasi-periodic oscillations (QPOs) in the quiescent dwarf nova, Z Cha using the XMM-Newton Observatory in the 0.3-10.0 keV range. Such QPOs are important for the diagnosis of disk structure in Z Cha and other dwarf novae. I discover two QPOs using the archival XMM-Newton EPIC da…",
+      "url": "https://arxiv.org/abs/2612.41431v1",
+      "publishedAt": "2026-12-24T18:55:37.000Z",
+      "tags": []
     },
     {
       "id": "7dab846a4dd7",
@@ -464,33 +479,6 @@
       "tags": []
     },
     {
-      "id": "b4fa3dada371",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Analytical models of X-ray polarization from accreting compact objects: Local emission, source geometry and relativistic transport",
-      "summary": "An analytic polarization model turns a local emission law into an observed polarization spectrum by two operations: an integration over the geometry of the source and a transport of the Stokes vector through the curved spacetime around the compact object. This chapter sets out that calculation in the form in which it i…",
-      "url": "https://arxiv.org/abs/2612.40829v1",
-      "publishedAt": "2026-12-24T11:38:17.000Z",
-      "tags": []
-    },
-    {
-      "id": "678f81bc44e4",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "tags": [
-        "Astrophysics",
-        "Astrophysics Division",
-        "Exoplanets",
-        "Goddard Space Flight Center",
-        "Hubble Space Telescope",
-        "Stars"
-      ]
-    },
-    {
       "id": "9aa02e940946",
       "agency": "esa",
       "source": "ESA/Hubble news",
@@ -499,145 +487,6 @@
       "url": "https://esahubble.org/news/heic2615/",
       "publishedAt": "2026-12-24T10:00:00.000Z",
       "tags": []
-    },
-    {
-      "id": "6d938dfcbf34",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professiona…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "publishedAt": "2026-12-24T05:05:00.000Z",
-      "tags": [
-        "APOD"
-      ]
-    },
-    {
-      "id": "904a9c6ad9d2",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-      "publishedAt": "2026-12-23T22:42:08.000Z",
-      "tags": []
-    },
-    {
-      "id": "3697408abb7c",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base…",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "publishedAt": "2026-12-23T17:00:09.000Z",
-      "tags": [
-        "MoonFall",
-        "Earth's Moon",
-        "Jet Propulsion Laboratory",
-        "Moon Base"
-      ]
-    },
-    {
-      "id": "8599d398195c",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "publishedAt": "2026-12-23T16:02:41.000Z",
-      "tags": [
-        "Curiosity (Rover)",
-        "Jet Propulsion Laboratory",
-        "Mars",
-        "Mars Exploration Program"
-      ]
-    },
-    {
-      "id": "9a7fbc32d1b1",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "Christmas in Low Earth Orbit",
-      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minut…",
-      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "publishedAt": "2026-12-23T15:53:02.000Z",
-      "tags": [
-        "International Space Station (ISS)"
-      ]
-    },
-    {
-      "id": "8270e0a4d36f",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronom…",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-      "publishedAt": "2026-12-23T05:05:00.000Z",
-      "tags": [
-        "APOD"
-      ]
-    },
-    {
-      "id": "892ee1f74838",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "publishedAt": "2026-12-22T22:28:49.000Z",
-      "tags": [
-        "Space Launch System (SLS)",
-        "Artemis",
-        "Artemis 3",
-        "Human Spaceflight Mission Directorate",
-        "Kennedy Space Center",
-        "Missions"
-      ]
-    },
-    {
-      "id": "7f39814c48d0",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after…",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "publishedAt": "2026-12-22T21:57:06.000Z",
-      "tags": [
-        "Humans in Space",
-        "International Space Station (ISS)"
-      ]
-    },
-    {
-      "id": "672bfcba4e54",
-      "agency": "nasa",
-      "source": "NASA breaking news",
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roma…",
-      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-      "publishedAt": "2026-12-22T20:29:55.000Z",
-      "tags": [
-        "General",
-        "Ames Research Center",
-        "Armstrong Flight Research Center",
-        "Glenn Research Center",
-        "Goddard Institute for Space Studies",
-        "Goddard Space Flight Center",
-        "Human Spaceflight Mission Directorate",
-        "Jet Propulsion Laboratory",
-        "Johnson Space Center",
-        "Katherine Johnson IV and V Facility",
-        "Kennedy Space Center",
-        "Langley Research Center",
-        "Marshall Space Flight Center",
-        "Michoud Assembly Facility",
-        "Mission Support Directorate",
-        "Missions",
-        "NASA Headquarters",
-        "Research and Technology Mission Directorate",
-        "Science Mission Directorate",
-        "Stennis Space Center",
-        "Wallops Flight Facility",
-        "White Sands Test Facility"
-      ]
     },
     {
       "id": "81fc97f60ea7",
@@ -727,6 +576,106 @@
       "summary": "Our home galaxy, the Milky Way, grew to its current size in part by consuming smaller galaxies. Now, new data from the NASA/ESA Hubble Space Telescope show definitive evidence of a dwarf galaxy merging with the young Milky Way galaxy in the earliest phases of its evolution. This finding extends our knowledge of our gal…",
       "url": "https://esahubble.org/news/heic2611/",
       "publishedAt": "2026-08-17T15:00:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "3961650ba49c",
+      "agency": "eso",
+      "source": "ESO press releases",
+      "title": "Astronomers find strongest evidence yet that Betelgeuse has a companion",
+      "summary": "At long last, astronomers have firm evidence that Betelgeuse, one of the most famous stars in the night sky, is not alone. Using the European Southern Observatory’s Very Large Telescope (ESO's VLT), a team led by French researcher Miguel Montargès obtained the clearest image ever of what likely is Betelgeuse B, the sta…",
+      "url": "https://www.eso.org/public/news/eso2611/",
+      "publishedAt": "2026-07-28T12:00:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "e6eb178dd881",
+      "agency": "eso",
+      "source": "ESO press releases",
+      "title": "New ‘exomoon’ detection challenges cosmic labels",
+      "summary": "Observations made with the European Southern Observatory’s Very Large Telescope (ESO’s VLT) have revealed evidence for a moon-like object in the CD-35 2722 system. Unlike moons in our Solar System, the newly found object does not orbit a planet, raising questions about what to name it. Instead, it circles a brown dwarf…",
+      "url": "https://www.eso.org/public/news/eso2610/",
+      "publishedAt": "2026-07-22T15:00:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "360321c6fce2",
+      "agency": "eso",
+      "source": "ESO press releases",
+      "title": "Faintest planet ever imaged from Earth found after more than 10 years of hide-and-seek",
+      "summary": "A team of astronomers have discovered a third planet orbiting the star Beta Pictoris. The new planet, Beta Pictoris d, is 100 times fainter than Beta Pictoris b — the first planet discovered in the same system — and is among the lightest exoplanets ever to be imaged from the ground. After spotting the planet using the…",
+      "url": "https://www.eso.org/public/news/eso2609/",
+      "publishedAt": "2026-07-15T12:00:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "fd5e4c61c44b",
+      "agency": "esa",
+      "source": "ESA/Hubble news",
+      "title": "Science Release: Hubble discovers first of star cluster’s missing black holes",
+      "summary": "The massive globular star cluster Omega Centauri has puzzled astronomers for decades. It should be filled with black holes left behind by exploding stars, yet evidence for them is scarce. Now, astronomers using archival data from the NASA/ESA Hubble Space Telescope and supportive observations from the NASA/ESA/CSA Jame…",
+      "url": "https://esahubble.org/news/heic2610/",
+      "publishedAt": "2026-07-13T14:00:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "2f49732bfb31",
+      "agency": "eso",
+      "source": "ESO press releases",
+      "title": "Older than the Sun: Astronomers find new clues to the origin of interstellar comet 3I/ATLAS",
+      "summary": "Astronomers have used the European Southern Observatory's Very Large Telescope (ESO's VLT) to study the composition of 3I/ATLAS, the brightest interstellar object ever seen, in detail. By measuring specific chemical fingerprints — the first observations of this kind for a comet that formed outside the Solar System — th…",
+      "url": "https://www.eso.org/public/news/eso2608/",
+      "publishedAt": "2026-07-06T09:00:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "5f25b1c34a64",
+      "agency": "eso",
+      "source": "ESO press releases",
+      "title": "\"Beyond the limit\": one million satellites and mirrors in space pose grave threat to the night sky",
+      "summary": "A new European Southern Observatory (ESO) study has found that current proposals to launch over 1.7 million satellites into orbit, including extremely bright ones, would have “devastating consequences for astronomy.” According to the study, no more than 100 000 faint satellites, below naked eye visibility, should orbit…",
+      "url": "https://www.eso.org/public/news/eso2607/",
+      "publishedAt": "2026-07-01T12:00:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "4aa41f616de8",
+      "agency": "esa",
+      "source": "ESA/Hubble news",
+      "title": "Science Release: Hubble details early galaxy transforming neighbourhood",
+      "summary": "Astronomers using the NASA/ESA Hubble Space Telescope have found something they never expected: ultraviolet light from a galaxy that existed just 1.4 billion years after the Big Bang. That galaxy contains tightly clustered young stars that produce ionising light capable of transforming the opaque, neutral gas within an…",
+      "url": "https://esahubble.org/news/heic2609/",
+      "publishedAt": "2026-06-23T14:00:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "fcf903c5aba3",
+      "agency": "esa",
+      "source": "ESA/Hubble news",
+      "title": "Photo Release: Hubble dazzles with young stars in Trifid Nebula for 36th anniversary",
+      "summary": "The NASA/ESA Hubble Space Telescope looked at a scene it first captured in 1997 in honour of its 36th anniversary: a small portion of a star-forming region about 5000 light-years away in the constellation Sagittarius, known as the Trifid Nebula. The image shows changes over incredibly short timescales and instills a se…",
+      "url": "https://esahubble.org/news/heic2608/",
+      "publishedAt": "2026-04-20T14:00:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "1d1bf1aaa4be",
+      "agency": "esa",
+      "source": "ESA/Hubble news",
+      "title": "Photo Release: Hubble revisits Crab Nebula to track 25 years of expansion",
+      "summary": "Nearly a millennium ago, astronomers witnessed a brilliant new star blazing in the sky — a supernova so bright it was visible in daylight for weeks. Today, its expanding remnant, the Crab Nebula, continues to evolve 6,500 light-years away. First linked to historical records by Edwin Hubble, the nebula has since been st…",
+      "url": "https://esahubble.org/news/heic2607/",
+      "publishedAt": "2026-03-23T14:00:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "fc6f29c600b1",
+      "agency": "esa",
+      "source": "ESA/Hubble news",
+      "title": "Science Release: Hubble unexpectedly catches comet breaking up",
+      "summary": "Comet K1, whose full name is Comet C/2025 K1 (ATLAS), had just passed its closest approach to the Sun and was heading out of the Solar System. Though it had been intact just days before, K1 fragmented into at least four pieces while the NASA/ESA Hubble Space Telescope was watching. The odds of that happening while Hubb…",
+      "url": "https://esahubble.org/news/heic2606/",
+      "publishedAt": "2026-03-18T14:00:00.000Z",
       "tags": []
     }
   ]
