@@ -1,13 +1,8 @@
 {
-  "generatedAt": "2026-12-24T22:35:52.501Z",
+  "generatedAt": "2026-12-25T04:58:04.294Z",
   "sourceCount": 5,
-  "itemCount": 55,
-  "errors": [
-    {
-      "source": "NASA Exoplanet Archive",
-      "message": "HTTP 504"
-    }
-  ],
+  "itemCount": 70,
+  "errors": [],
   "apod": {
     "date": "2026-11-30",
     "explanation": "Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't occur until 2042. Taken from Dhaka, Bangladesh, last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's iconic blue glow. The full Moon captured, known in some cultures as a Beaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon.Tomorrow's picture: open space\t\t\t\t\t\t",
@@ -18,6 +13,466 @@
     "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png"
   },
   "items": [
+    {
+      "id": "3bdca93ffce1",
+      "agency": "exo",
+      "ra": 268.8604583,
+      "dec": -30.7249194,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2025-BLG-1160L b — catalog entry updated",
+      "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "fc2fe505a496",
+      "agency": "exo",
+      "ra": 223.5745925,
+      "dec": 32.0169985,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 131724 b — catalog entry updated",
+      "summary": "Orbits HD 131724: discovered via Astrometry, 2026, 12.10x Earth radius, 6038.74x Earth mass, 539.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_131724",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "b287d1f2fafa",
+      "agency": "exo",
+      "ra": 154.7004896,
+      "dec": -66.9536851,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 89703 b — catalog entry updated",
+      "summary": "Orbits HD 89703: discovered via Astrometry, 2026, 12.20x Earth radius, 5085.25x Earth mass, 457.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_89703",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "92074c6afc5d",
+      "agency": "exo",
+      "ra": 63.6352067,
+      "dec": 23.5747366,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 26736 b — catalog entry updated",
+      "summary": "Orbits HD 26736: discovered via Astrometry, 2026, 13.00x Earth radius, 1144.18x Earth mass, 1446.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_26736",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "4c8f40e90ace",
+      "agency": "exo",
+      "ra": 207.130771,
+      "dec": -55.6152255,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 120056 b — catalog entry updated",
+      "summary": "Orbits HD 120056: discovered via Astrometry, 2026, 12.50x Earth radius, 3178.28x Earth mass, 324.5-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_120056",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "b76dbe53a7c4",
+      "agency": "exo",
+      "ra": 270.798625,
+      "dec": -27.4811111,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2022-BLG-1818L c — catalog entry updated",
+      "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "5b4ff99e6aa4",
+      "agency": "exo",
+      "ra": 83.0488162,
+      "dec": -44.6745698,
+      "source": "NASA Exoplanet Archive",
+      "title": "TOI-7550 b — catalog entry updated",
+      "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "6ba8d45b5801",
+      "agency": "exo",
+      "ra": 315.771922,
+      "dec": -19.3213554,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 200297 b — catalog entry updated",
+      "summary": "Orbits HD 200297: discovered via Astrometry, 2026, 13.60x Earth radius, 444.96x Earth mass, 1651.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_200297",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "36fa6b4976fc",
+      "agency": "exo",
+      "ra": 268.051125,
+      "dec": -29.0279306,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2022-BLG-2076L b — catalog entry updated",
+      "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "f5b549301f5f",
+      "agency": "exo",
+      "ra": 269.4067917,
+      "dec": -28.7150611,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2023-BLG-0469L b — catalog entry updated",
+      "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "168b3ad5f4ad",
+      "agency": "exo",
+      "ra": 274.283375,
+      "dec": -26.3596389,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2018-BLG-1743L b — catalog entry updated",
+      "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "636eaede3eb5",
+      "agency": "exo",
+      "ra": 298.1772916,
+      "dec": 42.2370289,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-1711 b — catalog entry updated",
+      "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "3aa7288092c5",
+      "agency": "exo",
+      "ra": 269.014,
+      "dec": -29.0828889,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
+      "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "41ce43ef4f92",
+      "agency": "exo",
+      "ra": 267.8535833,
+      "dec": -29.74225,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
+      "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "4fc4bf09fa92",
+      "agency": "exo",
+      "ra": 263.577917,
+      "dec": -27.14275,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
+      "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
+      "publishedAt": "2026-12-25T04:57:23.701Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "7dab846a4dd7",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential",
+      "summary": "Computing the full primordial bispectrum generated by fermion loops at finite chemical potential has been a longstanding challenge. We derive for the first time an analytic representation of the full bispectrum induced by Majorana or Dirac fermion triangle loops with nonzero chemical potential, such as those generated…",
+      "url": "https://arxiv.org/abs/2612.41389v1",
+      "publishedAt": "2026-12-24T18:32:53.000Z",
+      "tags": []
+    },
+    {
+      "id": "2f5d5d05c7c7",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "A third flare from AT 2021aeuk: brighter, longer, final?",
+      "summary": "Context. AT 2021aeuk was identified as a repeating nuclear transient, its third flare is currently ongoing. Aims. We aim at comparing the ongoing flare with the previous ones in the context of repeating nuclear flares. Methods. We present an analysis of multiband data of the new flare as well as Gaia DR4 data covering…",
+      "url": "https://arxiv.org/abs/2612.41385v1",
+      "publishedAt": "2026-12-24T18:31:55.000Z",
+      "tags": []
+    },
+    {
+      "id": "bf9f8f0711fd",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42",
+      "summary": "Gaia astrometry has revealed dormant black holes in binaries with a luminous star. A distant tertiary can constrain the mass loss and natal kick associated with black-hole formation. We test whether a faint star 358 mas from a dormant black-hole binary found in Gaia DR4 is bound to it, and measure its properties. The s…",
+      "url": "https://arxiv.org/abs/2612.41350v1",
+      "publishedAt": "2026-12-24T18:04:56.000Z",
+      "tags": []
+    },
+    {
+      "id": "bd7d79bd73af",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Spatial Resolution and Beam Dilution Effects on the Hi Linewidth-Size Relation",
+      "summary": "The neutral hydrogen (H I) 21-cm line is a powerful tracer of the physical properties of the neutral interstellar medium (ISM) in both the Milky Way and external galaxies. Joint H I emission-absorption studies, combining absorption measurements toward background quasars with corresponding emission spectra, provide valu…",
+      "url": "https://arxiv.org/abs/2612.41341v1",
+      "publishedAt": "2026-12-24T18:00:14.000Z",
+      "tags": []
+    },
+    {
+      "id": "f3e0e4a04a5a",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data",
+      "summary": "IceCube, the world's largest neutrino observatory, has been continuously collecting data since its completion in 2011. We present preliminary results on the diffuse astrophysical neutrino flavor composition using 13 years of IceCube double cascade data, combined with 8.2 years of through-going tracks and 10.5 years of…",
+      "url": "https://arxiv.org/abs/2612.41336v1",
+      "publishedAt": "2026-12-24T17:58:25.000Z",
+      "tags": []
+    },
+    {
+      "id": "035026bcedc5",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Nonlocal Scalar Coherence as a Common Source of Inflation and Late-Time Acceleration",
+      "summary": "The physical origin of primordial inflation and its possible connection to late-time cosmic acceleration remain fundamental open questions. We propose that the nonlocal coherence energy of a single ultralight scalar field can drive both epochs of accelerated expansion. The coherence energy density is proportional to th…",
+      "url": "https://arxiv.org/abs/2612.41327v1",
+      "publishedAt": "2026-12-24T17:51:12.000Z",
+      "tags": []
+    },
+    {
+      "id": "5c25ea002a7e",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Reassessing the Secular Period Change of δ Cephei: Rotation and Numerical Resolution in Stellar Evolution Models",
+      "summary": "We investigate the numerical robustness of evolutionary period-change predictions for the classical Cepheid Delta Cephei using rotating MESA stellar structures and GYRE fundamental radial-mode periods. In a controlled, wind-free model family of 5.23 solar masses, initial rotation fractions of 0.150 and 0.155 bracket th…",
+      "url": "https://arxiv.org/abs/2612.41303v1",
+      "publishedAt": "2026-12-24T17:34:18.000Z",
+      "tags": []
+    },
+    {
+      "id": "5d36a073f4af",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes",
+      "summary": "Primordial black holes (PBHs) can release electrons and positrons through Hawking evaporation. In cool-core galaxy clusters, part of the lepton kinetic energy is transferred to the hot gas by Coulomb collisions. We examine how much of this heating is allowed by the observed X-ray cooling luminosity. We calculate the co…",
+      "url": "https://arxiv.org/abs/2612.41266v1",
+      "publishedAt": "2026-12-24T17:07:13.000Z",
+      "tags": []
+    },
+    {
+      "id": "2affe6f00e99",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Twelve long-period black hole binaries from Gaia DR4 and archival astrometry",
+      "summary": "We combine Gaia DR4 epoch astrometry with archival imaging to identify 12 dormant black holes (BHs) in long-period binaries, 11 of which are new discoveries. The systems' orbital periods span 4.5--26 yr, with 10 exceeding the 5.5 yr baseline of DR4. Using archival astrometry, mostly from ground-based surveys, we detect…",
+      "url": "https://arxiv.org/abs/2612.41239v1",
+      "publishedAt": "2026-12-24T16:44:51.000Z",
+      "tags": []
+    },
+    {
+      "id": "1636e5dc40bc",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin",
+      "summary": "PG 0812+482 is a pulsating hot subdwarf B (sdB) star in a wide, near-circular Gaia DR4 astrometric orbit ($P = 1003.89 \\pm 5.27\\,\\mathrm{d}$, $e < 0.107$). Combining the DR4 orbit and bias-corrected parallax with broadband optical-mid-infrared photometry yields a high astrometric mass function ($f_{\\mathrm{ast}} = 0.82…",
+      "url": "https://arxiv.org/abs/2612.41210v1",
+      "publishedAt": "2026-12-24T16:25:12.000Z",
+      "tags": []
+    },
+    {
+      "id": "f4c09ca050ac",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Exothermic Scalar Dark Matter from $A_4\\times U(1)_D$ Symmetry Breaking",
+      "summary": "Motivated by the $248\\,\\mathrm{keV}$ nuclear recoil candidate reported by LUX-ZEPLIN, we study exothermic scalar dark matter in an extension of the Standard Model with $A_4\\times U(1)_D$ symmetry. The vacuum alignment of a single complex scalar triplet generates the dark photon mass and preserves two independent $Z_2$…",
+      "url": "https://arxiv.org/abs/2612.41196v1",
+      "publishedAt": "2026-12-24T16:12:32.000Z",
+      "tags": []
+    },
+    {
+      "id": "630f100e21bb",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Thermodynamic and dynamical instability of the Canfora-Maeda black hole",
+      "summary": "Canfora and Maeda found an exact Einstein-Skyrme black hole, for massless pions, whose hedgehog profile is frozen on the equator of the target three-sphere. Its small black holes have positive heat capacity, which has been read as a sign of local thermodynamic stability. We show that, in unbounded space, these black ho…",
+      "url": "https://arxiv.org/abs/2612.41144v1",
+      "publishedAt": "2026-12-24T15:40:08.000Z",
+      "tags": []
+    },
+    {
+      "id": "cb91a9e5edc1",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "A Macroscopic Thermodynamic Representation of Dynamical Dark Energy: Bayesian Constraints from Late-Time Data and Planck Distance Priors",
+      "summary": "We investigate a macroscopic thermodynamic representation of dark energy motivated by the effective chemical potential in nonextensive statistics. In a physical FLRW volume, the first law maps the evolution of $ξ_q$ exactly onto the perfect fluid continuity equation. Assuming a constant reduced effective chemical poten…",
+      "url": "https://arxiv.org/abs/2612.41105v1",
+      "publishedAt": "2026-12-24T15:15:26.000Z",
+      "tags": []
+    },
+    {
+      "id": "a92d096231b8",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Evolution of Ca II Triplet Activity in Solar Twins from Gaia DR4 RVS Mean Spectra",
+      "summary": "Weakened magnetic braking, the reduced efficiency of angular-momentum loss in old solar-type stars, has been inferred from rotation period measurements, yet whether it also leaves an imprint on the magnetic activity--age relation is unclear. Because magnetic activity is driven by stellar dynamo, which is closely relate…",
+      "url": "https://arxiv.org/abs/2612.41100v1",
+      "publishedAt": "2026-12-24T15:11:40.000Z",
+      "tags": []
+    },
+    {
+      "id": "a5b1eea5b0dd",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Spatially resolved metallicities in galaxies during the epoch of reionization from JWST NIRSpec/MSA prism spectroscopy",
+      "summary": "The baryon cycle has been extensively investigated as a key driver of galaxy evolution, and the gas-phase metallicity gradient serves as a sensitive probe of the underlying processes shaping galaxy formation and assembly. In this work, we exploit JWST NIRSpec micro-shutter assembly (MSA) PRISM observations from the UNC…",
+      "url": "https://arxiv.org/abs/2612.41030v1",
+      "publishedAt": "2026-12-24T14:12:53.000Z",
+      "tags": []
+    },
+    {
+      "id": "2cea86e3d18b",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The SpecCLIP Gaia DR4 Catalog IV: A Large Catalog of Distant Halo Red Giant Branch Stars",
+      "summary": "We present a large catalog of distant halo red giant branch (RGB) candidates at |b|>20° by combining SpecCLIP stellar parameters with synthetic Pan-STARRS1 (PS1) photometry that we derive from the same Gaia Data Release 4 (DR4) XP spectra. From 1,455,903,019 sources in the SpecCLIP DR4 catalog, we select metal-poor RGB…",
+      "url": "https://arxiv.org/abs/2612.41003v1",
+      "publishedAt": "2026-12-24T13:53:35.000Z",
+      "tags": []
+    },
+    {
+      "id": "0ea1e92561a2",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The SpecCLIP Catalog III: Stellar Ages from Isochrone Fitting",
+      "summary": "Large and reliable stellar age catalogs are essential for tracing the evolution of the Milky Way. The availability of Gaia XP spectra provides a unique opportunity to extend stellar age measurements to unprecedented sample sizes. We present one of the largest stellar age catalogs to date, comprising approximately 360 m…",
+      "url": "https://arxiv.org/abs/2612.41002v1",
+      "publishedAt": "2026-12-24T13:53:15.000Z",
+      "tags": []
+    },
+    {
+      "id": "5977a51a5cb6",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The SpecCLIP Catalog II: Stellar Distance Estimates from Gaia DR4 Parallaxes with SpecCLIP-informed Priors",
+      "summary": "We present improved parallax-based distances for stars with stellar parameters derived from Gaia DR4 XP spectra using SpecCLIP. We infer Bayesian distances for 1.37 billion stars using two approaches: a flat distance prior and population-dependent three-dimensional (3D) Galactic spatial priors informed by XP-based chem…",
+      "url": "https://arxiv.org/abs/2612.41001v1",
+      "publishedAt": "2026-12-24T13:53:02.000Z",
+      "tags": []
+    },
+    {
+      "id": "ce6ecee1ef20",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The SpecCLIP Gaia DR4 Catalog I: Model Adaptation, Stellar Atmospheric Parameters, and Chemical Abundances",
+      "summary": "We present a catalog of stellar atmospheric parameters, chemical abundances, and interstellar extinction for over 1.45 billion stars in Gaia Data Release 4, derived from Gaia XP spectra using SpecCLIP. We validate the derived parameters against independent reference data sets and demonstrate the scientific utility of t…",
+      "url": "https://arxiv.org/abs/2612.41000v1",
+      "publishedAt": "2026-12-24T13:52:51.000Z",
+      "tags": []
+    },
+    {
+      "id": "b7d2bb665592",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Empirical modeling and in-flight characterization of the extended point spread function for the Einstein Probe Wide-field X-ray Telescope",
+      "summary": "The lobster-eye micro-pore optics of the Einstein Probe Wide-field X-ray Telescope (EP/WXT) produce an extended and anisotropic point spread function (PSF), causing bright point sources to contaminate diffuse or extended X-ray emission over large detector areas. We develop an empirical, energy-dependent PSF reconstruct…",
+      "url": "https://arxiv.org/abs/2612.40995v1",
+      "publishedAt": "2026-12-24T13:49:32.000Z",
+      "tags": []
+    },
+    {
+      "id": "d5fd2cd2ee82",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
+      "summary": "Population studies of LIGO/Virgo/KAGRA binary black hole (BBH) mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog (GWTC) now enables flexible, agnostic approaches. Combining Uniform Manifold Approximation and Projection (UMAP) with…",
+      "url": "https://arxiv.org/abs/2612.39814v1",
+      "publishedAt": "2026-12-24T13:20:12.000Z",
+      "tags": []
+    },
+    {
+      "id": "d79550f32af7",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Analytic Matter Power Spectrum Inference",
+      "summary": "We present an analytic method for inferring the three-dimensional matter power spectrum from tomographic cosmic-shear measurements. At fixed projection geometry, growth history, and covariance, the conditional Gaussian likelihood is quadratic in the band-power amplitudes, allowing a closed-form, regularised reconstruct…",
+      "url": "https://arxiv.org/abs/2612.40901v1",
+      "publishedAt": "2026-12-24T12:32:32.000Z",
+      "tags": []
+    },
+    {
+      "id": "f733f95dbfb3",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "MLP Classification of cWB Triggers for Core-Collapse Supernovae Searches with a Single LIGO Detector",
+      "summary": "Machine learning techniques have emerged as powerful tools across various scientific contexts, including gravitational-wave data analysis. Their application can improve the characterization of the search background and suppress transient noise artifacts, thereby refining searches for gravitational-wave signals. To date…",
+      "url": "https://arxiv.org/abs/2612.40862v1",
+      "publishedAt": "2026-12-24T12:04:24.000Z",
+      "tags": []
+    },
+    {
+      "id": "d691dc98a6c0",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Radio Pulsar Navigation Systems: System Architecture and Design Considerations",
+      "summary": "Accurate navigation and timing on Earth and in near-Earth space rely primarily on global navigation satellite systems (GNSS), whose signals are degraded in obstructed environments, vulnerable to jamming and spoofing, and unavailable in deep space. Pulsars, i.e., pulsating neutron stars, offer a complementary solution a…",
+      "url": "https://arxiv.org/abs/2612.40859v1",
+      "publishedAt": "2026-12-24T12:02:13.000Z",
+      "tags": []
+    },
+    {
+      "id": "b4fa3dada371",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Analytical models of X-ray polarization from accreting compact objects: Local emission, source geometry and relativistic transport",
+      "summary": "An analytic polarization model turns a local emission law into an observed polarization spectrum by two operations: an integration over the geometry of the source and a transport of the Stokes vector through the curved spacetime around the compact object. This chapter sets out that calculation in the form in which it i…",
+      "url": "https://arxiv.org/abs/2612.40829v1",
+      "publishedAt": "2026-12-24T11:38:17.000Z",
+      "tags": []
+    },
     {
       "id": "678f81bc44e4",
       "agency": "nasa",
@@ -68,126 +523,6 @@
       "tags": []
     },
     {
-      "id": "2ae928635116",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys",
-      "summary": "JWST provides unprecedented weak lensing (WL) capability for studying galaxy clusters. Here we present an optimised pipeline that inverts JWST image distortions into a model-independent map of the projected matter distribution using the Kaiser & Squires technique. The pipeline is particularly well suited to JWST imagin…",
-      "url": "https://arxiv.org/abs/2612.39760v1",
-      "publishedAt": "2026-12-23T18:59:16.000Z",
-      "tags": []
-    },
-    {
-      "id": "33c074e3192d",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Hadronic cosmic-ray interactions in molecular clouds: gamma-ray, neutrino, and secondary particle fluxes from a full six-species nuclear composition",
-      "summary": "We present a Geant4 Monte Carlo simulation of cosmic-ray (CR) hadronic interactions in a spherical molecular cloud (${\\sim}5400\\,M_\\odot$, 13 concentric shells, $r^{-1.2}$ density profile) using six primary species (p, He, C, O, Si, Fe) drawn from GalProp-HelMod local interstellar spectra from 1 GeV/nuc to 1 PeV/nuc, w…",
-      "url": "https://arxiv.org/abs/2612.39735v1",
-      "publishedAt": "2026-12-23T18:51:16.000Z",
-      "tags": []
-    },
-    {
-      "id": "c1f5097034c7",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Sita: an unmixed, very metal-poor polar stream crossing the solar neighbourhood",
-      "summary": "Gaia DR4 more than doubles the number of halo stars near the Sun (within 3 kpc) with full phase-space coordinates, opening the local halo to a search for structures too sparse to detect in earlier releases. We report the discovery of Sita, a new polar stream identified in Gaia DR4 through the clustering of overdensitie…",
-      "url": "https://arxiv.org/abs/2612.39716v1",
-      "publishedAt": "2026-12-23T18:43:16.000Z",
-      "tags": []
-    },
-    {
-      "id": "ad0c707c4509",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Turbulent magnetic decay at low Reynolds numbers across cosmic recombination",
-      "summary": "Primordial magnetic fields (PMFs) evolve through alternating periods of turbulent and viscous magnetohydrodynamics (MHD). Near the time of recombination, the plasma is in a highly viscous state due to the large drag imposed by free-streaming photons. The typical scaling laws derived for the inverse cascade and nonlinea…",
-      "url": "https://arxiv.org/abs/2612.39678v1",
-      "publishedAt": "2026-12-23T18:26:58.000Z",
-      "tags": []
-    },
-    {
-      "id": "9a35237d0f6b",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
-      "summary": "Fuzzy dark matter (FDM) solitons, as the only stable solution of the Schrödinger-Poisson (SP) equations, are a kind of diffuse and extended astrophysical object. By incorporating the evolution of supermassive black hole (SMBH) into the SP system, this SP system extension can be used to study the SMBH--FDM soliton binar…",
-      "url": "https://arxiv.org/abs/2612.39677v1",
-      "publishedAt": "2026-12-23T18:26:52.000Z",
-      "tags": []
-    },
-    {
-      "id": "6a79c25b1bb5",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Bayesian phase-coherent timing of the Be/X-ray pulsar 2S 1553-542: a 16-yr orbital ephemeris and a spin-up rate scaling as $L^{1.3}$",
-      "summary": "Be/X-ray binary pulsars are natural laboratories for measuring parameters related to binary orbits and accretion torques, but within one outburst the orbital Doppler shifts and the intrinsic spin-up are hard to separate. For 2S 1553-542, previous orbital solutions rely on single outbursts and diverge when extrapolated…",
-      "url": "https://arxiv.org/abs/2612.39665v1",
-      "publishedAt": "2026-12-23T18:19:59.000Z",
-      "tags": []
-    },
-    {
-      "id": "9eba21b640ff",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "A simple form of the Kerr-Newman and Reissner-Nordström black holes accelerating in a Bertotti-Robinson field",
-      "summary": "In this paper we present a novel, and remarkably simple, form of the solution of the Einstein-Maxwell equations that describes an accelerating, rotating and charged black hole immersed in an external Bertotti-Robinson electromagnetic field. The main physical and geometrical properties of this class are analyzed. In par…",
-      "url": "https://arxiv.org/abs/2612.39650v1",
-      "publishedAt": "2026-12-23T18:11:35.000Z",
-      "tags": []
-    },
-    {
-      "id": "675069d9005f",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Giant planet demographics from a radial-velocity sample of 1167 FGK dwarfs: occurrence rates, planet and stellar dependencies",
-      "summary": "The statistical properties of giant planets ($0.3 \\leq M_p \\leq 20\\,M_\\mathrm{Jup}$) across all orbital separations hold the key to unraveling the dominant mechanisms of planet formation and subsequent dynamical evolution. We aim to establish a complete, robust demographic census of giant planets orbiting a sample of 1…",
-      "url": "https://arxiv.org/abs/2612.39610v1",
-      "publishedAt": "2026-12-23T17:51:39.000Z",
-      "tags": []
-    },
-    {
-      "id": "6aaa1994b16e",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Diffuse Galactic gamma-ray and neutrino emission in a model with slow cosmic-ray diffusion in the Galactic disk",
-      "summary": "The spectral features in the primary and secondary cosmic ray (CR) fluxes can be associated to individual sources of source groups in a model in which CRs diffuse slowly through the Galactic disk. Within this model, local CR measurements do not represent the average Galactic CR spectrum properties and hence cannot be u…",
-      "url": "https://arxiv.org/abs/2612.39605v1",
-      "publishedAt": "2026-12-23T17:48:53.000Z",
-      "tags": []
-    },
-    {
-      "id": "055ef51c22e8",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling",
-      "summary": "We present a catalogue of 1,051 strong gravitational lens candidates identified in a search of 33,101 galaxy cluster fields in Euclid Data Release 1 (DR1), forming a gold sample for strong-lensing modelling. Based on the lensing morphology and the mass scale of the dominant deflector, we classify 451 candidates as gala…",
-      "url": "https://arxiv.org/abs/2612.39596v1",
-      "publishedAt": "2026-12-23T17:42:50.000Z",
-      "tags": []
-    },
-    {
-      "id": "4d5ff0724c3c",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Constraining the population of former companions to young neutron stars with Gaia DR4",
-      "summary": "Binary population synthesis models predict that core-collapse supernovae disrupt 80% to 90% of massive binaries, ejecting the surviving companion. However, identifying these former companions is challenging due to astrometric error propagation and chance alignments in dense Galactic fields. We perform a systematic 3D r…",
-      "url": "https://arxiv.org/abs/2612.39520v1",
-      "publishedAt": "2026-12-23T17:06:24.000Z",
-      "tags": []
-    },
-    {
-      "id": "88285dc867f9",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "The catalogue of clusters, associations, and tidal streams. I. An initial catalogue of clusters in Gaia DR4",
-      "summary": "Star clusters, stellar streams, and associations are a cornerstone of stellar and galactic astrophysics. From tracing galaxy structure to calibrating stellar physics, accurate cluster catalogues are essential to underpin a multitude of core science. In this work, we present a catalogue of 12495 star clusters and stream…",
-      "url": "https://arxiv.org/abs/2612.39517v1",
-      "publishedAt": "2026-12-23T17:04:59.000Z",
-      "tags": []
-    },
-    {
       "id": "3697408abb7c",
       "agency": "nasa",
       "source": "NASA breaking news",
@@ -201,76 +536,6 @@
         "Jet Propulsion Laboratory",
         "Moon Base"
       ]
-    },
-    {
-      "id": "0e3fddb949a6",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Observations of 174 pulsars at 8.60 GHz using the TMRT",
-      "summary": "We present simultaneous observations of 174 pulsars at 2.25 and 8.60~GHz with the Shanghai Tianma Radio Telescope (TMRT). Using updated timing ephemerides derived from the 2.25~GHz data, we phase-aligned and combined multi-epoch 8.60~GHz observations to improve sensitivity. All 174 pulsars were detected at both frequen…",
-      "url": "https://arxiv.org/abs/2612.39493v1",
-      "publishedAt": "2026-12-23T16:52:22.000Z",
-      "tags": []
-    },
-    {
-      "id": "978f953b5860",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "A Search for Late-type Brown Dwarfs in Euclid DR1-Foundation: A Follow-up to the Quick Data Release 1 Study",
-      "summary": "The photometric and spectroscopic search for mid-to-late T dwarfs conducted by Kiwy et al. using the Euclid Quick Data Release 1 (Q1) is extended to the DR1-Foundation Wide and Deep surveys. The original near-infrared color selection is retained, while the refined photometric and morphological criteria are adapted to t…",
-      "url": "https://arxiv.org/abs/2612.39478v1",
-      "publishedAt": "2026-12-23T16:40:34.000Z",
-      "tags": []
-    },
-    {
-      "id": "2d4ae2481456",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Optical Variability of Five Spider Pulsars Observed with TESS",
-      "summary": "Spider millisecond pulsars (MSPs) provide valuable laboratories for studying orbital variability and binary interactions with their low-mass companions. We analyze multi-epoch \\textit{Transiting Exoplanet Survey Satellite} (\\textit{TESS}) photometry of five spider MSP binaries: the transitional MSPs J1023$+$0038 and J1…",
-      "url": "https://arxiv.org/abs/2612.39458v1",
-      "publishedAt": "2026-12-23T16:28:48.000Z",
-      "tags": []
-    },
-    {
-      "id": "af4dfa0d2295",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "False-positive microlensing free-floating planets",
-      "summary": "Short-timescale stellar variability, particularly stellar flares, can mimic microlensing events. This could lead to false-positive detection of free-floating planets in large-scale photometric surveys. We aim to systematically investigate the extent to which the stellar flares can be misclassified as short-timescale mi…",
-      "url": "https://arxiv.org/abs/2612.39456v1",
-      "publishedAt": "2026-12-23T16:27:36.000Z",
-      "tags": []
-    },
-    {
-      "id": "1e69c49e2e6f",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Neutrinos from magnetized Seyfert coronae: Probing magnetic reconnection with IceCube",
-      "summary": "Compelling evidence of TeV neutrinos from the Seyfert galaxy NGC 1068, observed without accompanying TeV $γ$-rays, supports its corona as the most likely production site. Although searches found hints of similar emitters, the production mechanism remains unresolved. Among the proposed coronal scenarios, we explore reco…",
-      "url": "https://arxiv.org/abs/2612.39446v1",
-      "publishedAt": "2026-12-23T16:20:07.000Z",
-      "tags": []
-    },
-    {
-      "id": "809735fab95a",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "A complete calculation of the inflationary one-loop power spectrum with enhanced small-scale fluctuations",
-      "summary": "We present the first complete calculation of the one-loop power spectrum of the curvature perturbation for arbitrary deviations from slow-roll (SR). We identify the dominant cubic and quartic interactions in canonical single-field models, and we show that both tadpoles and UV divergences can be renormalized by a shift…",
-      "url": "https://arxiv.org/abs/2612.39419v1",
-      "publishedAt": "2026-12-23T16:08:19.000Z",
-      "tags": []
-    },
-    {
-      "id": "f8fa3f3850ff",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "A Search for Candidate Galactic Outflows: The Case Study of Abell 2199",
-      "summary": "We present a study of candidate galactic outflows, driven by either active galactic nuclei (AGN) or stellar feedback in the galaxy cluster environment. Our analysis focuses on the non-relaxed galaxy cluster Abell 2199, which provides a dynamic environment to search for and characterize candidate galactic outflows and e…",
-      "url": "https://arxiv.org/abs/2612.39418v1",
-      "publishedAt": "2026-12-23T16:08:10.000Z",
-      "tags": []
     },
     {
       "id": "8599d398195c",
@@ -298,66 +563,6 @@
       "tags": [
         "International Space Station (ISS)"
       ]
-    },
-    {
-      "id": "fc1e973033d9",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "ALP-meson phenomenology: mixing, decays and scattering amplitudes",
-      "summary": "Axion-like particles (ALPs) with masses below the GeV scale interact with the lightest pseudoscalar mesons, so their couplings can be probed in $η$ and $η'$ decays and through meson scattering in the early Universe. We study these interactions at leading order in large-$N_c$ chiral perturbation theory, for an ALP with…",
-      "url": "https://arxiv.org/abs/2612.39354v1",
-      "publishedAt": "2026-12-23T15:32:07.000Z",
-      "tags": []
-    },
-    {
-      "id": "c964eebda2b3",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Ultra-high-z JWST galaxy candidates: Redshift prior and likelihood choices in photometric selection",
-      "summary": "The most extreme JWST galaxy candidates, at photometric redshifts $z\\gtrsim15$, are often selected from multimodal redshift posteriors in which a Lyman-break solution competes with lower-redshift alternatives. We quantify how the redshift prior and the treatment of faint fluxes affect the probability of a high-redshift…",
-      "url": "https://arxiv.org/abs/2612.39326v1",
-      "publishedAt": "2026-12-23T15:18:27.000Z",
-      "tags": []
-    },
-    {
-      "id": "32e25ab4fff2",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Most Cold Jupiters Have Near-Coplanar Hot Super-Earth Companions",
-      "summary": "We conduct a uniform TESS transit search across 509 cold Jupiter (CJ; $M_{p} 300\\,$d) hosts from the Gaia Data Release 4 (DR4) astrometric gold sample, and identify seven hot super-Earths (HSEs; $1 \\le R_{p} \\le 4\\,R_\\oplus$, $1 \\le P \\le 10\\,$d) around six stars. Using Gaia DR4 epoch astrometry, we also derive orbital…",
-      "url": "https://arxiv.org/abs/2612.39291v1",
-      "publishedAt": "2026-12-23T15:07:25.000Z",
-      "tags": []
-    },
-    {
-      "id": "2d0b2cba1073",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Finite-temperature superfluid fraction of neutrons in the crystalline inner crust of neutron stars",
-      "summary": "The unbound neutrons in the inner crust of a neutron star form a superfluid that has to flow through a crystal lattice of nuclear clusters. Bragg scattering by the lattice reduces the superfluid density, which enters the angular momentum budget of pulsar glitches and the thermal evolution of the star. It was recently r…",
-      "url": "https://arxiv.org/abs/2612.39276v1",
-      "publishedAt": "2026-12-23T15:02:03.000Z",
-      "tags": []
-    },
-    {
-      "id": "cfb6c5155867",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "Probing halo gas with Mg II absorption in DESI DR1 quasar spectra",
-      "summary": "We use Data Release 1 of the Dark Energy Spectroscopic Instrument to measure Mg$\\,$II absorption around galaxies at $0.3<z<1.6$, stacking the spectra of background quasars in the rest frames of the foreground galaxies. We fit the contributions of the host halo and neighboring halos to the mean excess absorption. We mea…",
-      "url": "https://arxiv.org/abs/2612.39270v1",
-      "publishedAt": "2026-12-23T14:59:43.000Z",
-      "tags": []
-    },
-    {
-      "id": "5618b1c160a3",
-      "agency": "arxiv",
-      "source": "arXiv astro-ph (new submissions)",
-      "title": "TESSting the relation between inner transiting planets and outer astrometric giants using Gaia DR4",
-      "summary": "The correlation between inner small planets and outer giant planets provides a key constraint on models of planet formation and evolution, but its strength has been debated. Here, we investigate the correlation using two homogeneous datasets: transiting planets from TESS and astrometric planets from Gaia DR4, compared…",
-      "url": "https://arxiv.org/abs/2612.39263v1",
-      "publishedAt": "2026-12-23T14:57:42.000Z",
-      "tags": []
     },
     {
       "id": "8270e0a4d36f",
@@ -522,106 +727,6 @@
       "summary": "Our home galaxy, the Milky Way, grew to its current size in part by consuming smaller galaxies. Now, new data from the NASA/ESA Hubble Space Telescope show definitive evidence of a dwarf galaxy merging with the young Milky Way galaxy in the earliest phases of its evolution. This finding extends our knowledge of our gal…",
       "url": "https://esahubble.org/news/heic2611/",
       "publishedAt": "2026-08-17T15:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "3961650ba49c",
-      "agency": "eso",
-      "source": "ESO press releases",
-      "title": "Astronomers find strongest evidence yet that Betelgeuse has a companion",
-      "summary": "At long last, astronomers have firm evidence that Betelgeuse, one of the most famous stars in the night sky, is not alone. Using the European Southern Observatory’s Very Large Telescope (ESO's VLT), a team led by French researcher Miguel Montargès obtained the clearest image ever of what likely is Betelgeuse B, the sta…",
-      "url": "https://www.eso.org/public/news/eso2611/",
-      "publishedAt": "2026-07-28T12:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "e6eb178dd881",
-      "agency": "eso",
-      "source": "ESO press releases",
-      "title": "New ‘exomoon’ detection challenges cosmic labels",
-      "summary": "Observations made with the European Southern Observatory’s Very Large Telescope (ESO’s VLT) have revealed evidence for a moon-like object in the CD-35 2722 system. Unlike moons in our Solar System, the newly found object does not orbit a planet, raising questions about what to name it. Instead, it circles a brown dwarf…",
-      "url": "https://www.eso.org/public/news/eso2610/",
-      "publishedAt": "2026-07-22T15:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "360321c6fce2",
-      "agency": "eso",
-      "source": "ESO press releases",
-      "title": "Faintest planet ever imaged from Earth found after more than 10 years of hide-and-seek",
-      "summary": "A team of astronomers have discovered a third planet orbiting the star Beta Pictoris. The new planet, Beta Pictoris d, is 100 times fainter than Beta Pictoris b — the first planet discovered in the same system — and is among the lightest exoplanets ever to be imaged from the ground. After spotting the planet using the…",
-      "url": "https://www.eso.org/public/news/eso2609/",
-      "publishedAt": "2026-07-15T12:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "fd5e4c61c44b",
-      "agency": "esa",
-      "source": "ESA/Hubble news",
-      "title": "Science Release: Hubble discovers first of star cluster’s missing black holes",
-      "summary": "The massive globular star cluster Omega Centauri has puzzled astronomers for decades. It should be filled with black holes left behind by exploding stars, yet evidence for them is scarce. Now, astronomers using archival data from the NASA/ESA Hubble Space Telescope and supportive observations from the NASA/ESA/CSA Jame…",
-      "url": "https://esahubble.org/news/heic2610/",
-      "publishedAt": "2026-07-13T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "2f49732bfb31",
-      "agency": "eso",
-      "source": "ESO press releases",
-      "title": "Older than the Sun: Astronomers find new clues to the origin of interstellar comet 3I/ATLAS",
-      "summary": "Astronomers have used the European Southern Observatory's Very Large Telescope (ESO's VLT) to study the composition of 3I/ATLAS, the brightest interstellar object ever seen, in detail. By measuring specific chemical fingerprints — the first observations of this kind for a comet that formed outside the Solar System — th…",
-      "url": "https://www.eso.org/public/news/eso2608/",
-      "publishedAt": "2026-07-06T09:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "5f25b1c34a64",
-      "agency": "eso",
-      "source": "ESO press releases",
-      "title": "\"Beyond the limit\": one million satellites and mirrors in space pose grave threat to the night sky",
-      "summary": "A new European Southern Observatory (ESO) study has found that current proposals to launch over 1.7 million satellites into orbit, including extremely bright ones, would have “devastating consequences for astronomy.” According to the study, no more than 100 000 faint satellites, below naked eye visibility, should orbit…",
-      "url": "https://www.eso.org/public/news/eso2607/",
-      "publishedAt": "2026-07-01T12:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "4aa41f616de8",
-      "agency": "esa",
-      "source": "ESA/Hubble news",
-      "title": "Science Release: Hubble details early galaxy transforming neighbourhood",
-      "summary": "Astronomers using the NASA/ESA Hubble Space Telescope have found something they never expected: ultraviolet light from a galaxy that existed just 1.4 billion years after the Big Bang. That galaxy contains tightly clustered young stars that produce ionising light capable of transforming the opaque, neutral gas within an…",
-      "url": "https://esahubble.org/news/heic2609/",
-      "publishedAt": "2026-06-23T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "fcf903c5aba3",
-      "agency": "esa",
-      "source": "ESA/Hubble news",
-      "title": "Photo Release: Hubble dazzles with young stars in Trifid Nebula for 36th anniversary",
-      "summary": "The NASA/ESA Hubble Space Telescope looked at a scene it first captured in 1997 in honour of its 36th anniversary: a small portion of a star-forming region about 5000 light-years away in the constellation Sagittarius, known as the Trifid Nebula. The image shows changes over incredibly short timescales and instills a se…",
-      "url": "https://esahubble.org/news/heic2608/",
-      "publishedAt": "2026-04-20T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "1d1bf1aaa4be",
-      "agency": "esa",
-      "source": "ESA/Hubble news",
-      "title": "Photo Release: Hubble revisits Crab Nebula to track 25 years of expansion",
-      "summary": "Nearly a millennium ago, astronomers witnessed a brilliant new star blazing in the sky — a supernova so bright it was visible in daylight for weeks. Today, its expanding remnant, the Crab Nebula, continues to evolve 6,500 light-years away. First linked to historical records by Edwin Hubble, the nebula has since been st…",
-      "url": "https://esahubble.org/news/heic2607/",
-      "publishedAt": "2026-03-23T14:00:00.000Z",
-      "tags": []
-    },
-    {
-      "id": "fc6f29c600b1",
-      "agency": "esa",
-      "source": "ESA/Hubble news",
-      "title": "Science Release: Hubble unexpectedly catches comet breaking up",
-      "summary": "Comet K1, whose full name is Comet C/2025 K1 (ATLAS), had just passed its closest approach to the Sun and was heading out of the Solar System. Though it had been intact just days before, K1 fragmented into at least four pieces while the NASA/ESA Hubble Space Telescope was watching. The odds of that happening while Hubb…",
-      "url": "https://esahubble.org/news/heic2606/",
-      "publishedAt": "2026-03-18T14:00:00.000Z",
       "tags": []
     }
   ]
