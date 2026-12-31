@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-31T05:23:44.158Z",
+  "generatedAt": "2026-12-31T14:00:03.963Z",
   "sourceCount": 5,
-  "itemCount": 35,
+  "itemCount": 60,
   "errors": [
     {
       "source": "NASA breaking news",
-      "message": "Status code 429"
-    },
-    {
-      "source": "arXiv astro-ph (new submissions)",
       "message": "Status code 429"
     }
   ],
@@ -23,174 +19,6 @@
   },
   "items": [
     {
-      "id": "92074c6afc5d",
-      "agency": "exo",
-      "ra": 63.6352067,
-      "dec": 23.5747366,
-      "source": "NASA Exoplanet Archive",
-      "title": "HD 26736 b — catalog entry updated",
-      "summary": "Orbits HD 26736: discovered via Astrometry, 2026, 13.00x Earth radius, 1144.18x Earth mass, 1446.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_26736",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Astrometry"
-      ]
-    },
-    {
-      "id": "4c8f40e90ace",
-      "agency": "exo",
-      "ra": 207.130771,
-      "dec": -55.6152255,
-      "source": "NASA Exoplanet Archive",
-      "title": "HD 120056 b — catalog entry updated",
-      "summary": "Orbits HD 120056: discovered via Astrometry, 2026, 12.50x Earth radius, 3178.28x Earth mass, 324.5-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_120056",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Astrometry"
-      ]
-    },
-    {
-      "id": "b76dbe53a7c4",
-      "agency": "exo",
-      "ra": 270.798625,
-      "dec": -27.4811111,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2022-BLG-1818L c — catalog entry updated",
-      "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "5b4ff99e6aa4",
-      "agency": "exo",
-      "ra": 83.0488162,
-      "dec": -44.6745698,
-      "source": "NASA Exoplanet Archive",
-      "title": "TOI-7550 b — catalog entry updated",
-      "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "6ba8d45b5801",
-      "agency": "exo",
-      "ra": 315.771922,
-      "dec": -19.3213554,
-      "source": "NASA Exoplanet Archive",
-      "title": "HD 200297 b — catalog entry updated",
-      "summary": "Orbits HD 200297: discovered via Astrometry, 2026, 13.60x Earth radius, 444.96x Earth mass, 1651.0-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_200297",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Astrometry"
-      ]
-    },
-    {
-      "id": "36fa6b4976fc",
-      "agency": "exo",
-      "ra": 268.051125,
-      "dec": -29.0279306,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2022-BLG-2076L b — catalog entry updated",
-      "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "f5b549301f5f",
-      "agency": "exo",
-      "ra": 269.4067917,
-      "dec": -28.7150611,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2023-BLG-0469L b — catalog entry updated",
-      "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "168b3ad5f4ad",
-      "agency": "exo",
-      "ra": 274.283375,
-      "dec": -26.3596389,
-      "source": "NASA Exoplanet Archive",
-      "title": "KMT-2018-BLG-1743L b — catalog entry updated",
-      "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "636eaede3eb5",
-      "agency": "exo",
-      "ra": 298.1772916,
-      "dec": 42.2370289,
-      "source": "NASA Exoplanet Archive",
-      "title": "Kepler-1711 b — catalog entry updated",
-      "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Transit"
-      ]
-    },
-    {
-      "id": "3aa7288092c5",
-      "agency": "exo",
-      "ra": 269.014,
-      "dec": -29.0828889,
-      "source": "NASA Exoplanet Archive",
-      "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
-      "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "41ce43ef4f92",
-      "agency": "exo",
-      "ra": 267.8535833,
-      "dec": -29.74225,
-      "source": "NASA Exoplanet Archive",
-      "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
-      "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
-      "id": "4fc4bf09fa92",
-      "agency": "exo",
-      "ra": 263.577917,
-      "dec": -27.14275,
-      "source": "NASA Exoplanet Archive",
-      "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
-      "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
-      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
-      "publishedAt": "2026-12-31T05:23:41.547Z",
-      "tags": [
-        "Microlensing"
-      ]
-    },
-    {
       "id": "3bdca93ffce1",
       "agency": "exo",
       "ra": 268.8604583,
@@ -199,7 +27,7 @@
       "title": "KMT-2025-BLG-1160L b — catalog entry updated",
       "summary": "Orbits KMT-2025-BLG-1160L: discovered via Microlensing, 2026, 5.43x Earth radius, 25.36x Earth mass.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L",
-      "publishedAt": "2026-12-31T05:23:41.546Z",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
       "tags": [
         "Microlensing"
       ]
@@ -213,7 +41,7 @@
       "title": "HD 131724 b — catalog entry updated",
       "summary": "Orbits HD 131724: discovered via Astrometry, 2026, 12.10x Earth radius, 6038.74x Earth mass, 539.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_131724",
-      "publishedAt": "2026-12-31T05:23:41.546Z",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
       "tags": [
         "Astrometry"
       ]
@@ -227,10 +55,428 @@
       "title": "HD 89703 b — catalog entry updated",
       "summary": "Orbits HD 89703: discovered via Astrometry, 2026, 12.20x Earth radius, 5085.25x Earth mass, 457.0-day orbit.",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_89703",
-      "publishedAt": "2026-12-31T05:23:41.546Z",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
       "tags": [
         "Astrometry"
       ]
+    },
+    {
+      "id": "92074c6afc5d",
+      "agency": "exo",
+      "ra": 63.6352067,
+      "dec": 23.5747366,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 26736 b — catalog entry updated",
+      "summary": "Orbits HD 26736: discovered via Astrometry, 2026, 13.00x Earth radius, 1144.18x Earth mass, 1446.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_26736",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "4c8f40e90ace",
+      "agency": "exo",
+      "ra": 207.130771,
+      "dec": -55.6152255,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 120056 b — catalog entry updated",
+      "summary": "Orbits HD 120056: discovered via Astrometry, 2026, 12.50x Earth radius, 3178.28x Earth mass, 324.5-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_120056",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "b76dbe53a7c4",
+      "agency": "exo",
+      "ra": 270.798625,
+      "dec": -27.4811111,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2022-BLG-1818L c — catalog entry updated",
+      "summary": "Orbits KMT-2022-BLG-1818L: discovered via Microlensing, 2026, 13.20x Earth radius, 114.42x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "5b4ff99e6aa4",
+      "agency": "exo",
+      "ra": 83.0488162,
+      "dec": -44.6745698,
+      "source": "NASA Exoplanet Archive",
+      "title": "TOI-7550 b — catalog entry updated",
+      "summary": "Orbits TOI-7550: discovered via Transit, 2026, 2.90x Earth radius, 8.75x Earth mass, 5.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "6ba8d45b5801",
+      "agency": "exo",
+      "ra": 315.771922,
+      "dec": -19.3213554,
+      "source": "NASA Exoplanet Archive",
+      "title": "HD 200297 b — catalog entry updated",
+      "summary": "Orbits HD 200297: discovered via Astrometry, 2026, 13.60x Earth radius, 444.96x Earth mass, 1651.0-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD_200297",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Astrometry"
+      ]
+    },
+    {
+      "id": "36fa6b4976fc",
+      "agency": "exo",
+      "ra": 268.051125,
+      "dec": -29.0279306,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2022-BLG-2076L b — catalog entry updated",
+      "summary": "Orbits KMT-2022-BLG-2076L: discovered via Microlensing, 2025, 13.90x Earth radius, 279.69x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "f5b549301f5f",
+      "agency": "exo",
+      "ra": 269.4067917,
+      "dec": -28.7150611,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2023-BLG-0469L b — catalog entry updated",
+      "summary": "Orbits KMT-2023-BLG-0469L: discovered via Microlensing, 2024, 7.04x Earth radius, 39.41x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "168b3ad5f4ad",
+      "agency": "exo",
+      "ra": 274.283375,
+      "dec": -26.3596389,
+      "source": "NASA Exoplanet Archive",
+      "title": "KMT-2018-BLG-1743L b — catalog entry updated",
+      "summary": "Orbits KMT-2018-BLG-1743L: discovered via Microlensing, 2021, 10.50x Earth radius, 77.87x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "636eaede3eb5",
+      "agency": "exo",
+      "ra": 298.1772916,
+      "dec": 42.2370289,
+      "source": "NASA Exoplanet Archive",
+      "title": "Kepler-1711 b — catalog entry updated",
+      "summary": "Orbits Kepler-1711: discovered via Transit, 2021, 1.92x Earth radius, 4.36x Earth mass, 21.1-day orbit.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Transit"
+      ]
+    },
+    {
+      "id": "3aa7288092c5",
+      "agency": "exo",
+      "ra": 269.014,
+      "dec": -29.0828889,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2018-BLG-1011L c — catalog entry updated",
+      "summary": "Orbits OGLE-2018-BLG-1011L: discovered via Microlensing, 2019, 13.20x Earth radius, 890.00x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "41ce43ef4f92",
+      "agency": "exo",
+      "ra": 267.8535833,
+      "dec": -29.74225,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2016-BLG-1266L b — catalog entry updated",
+      "summary": "Orbits OGLE-2016-BLG-1266L: discovered via Microlensing, 2018, 12.40x Earth radius, 3813.94x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "4fc4bf09fa92",
+      "agency": "exo",
+      "ra": 263.577917,
+      "dec": -27.14275,
+      "source": "NASA Exoplanet Archive",
+      "title": "OGLE-2012-BLG-0026L c — catalog entry updated",
+      "summary": "Orbits OGLE-2012-BLG-0026L: discovered via Microlensing, 2012, 13.90x Earth radius, 270.00x Earth mass.",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L",
+      "publishedAt": "2026-12-31T13:59:32.646Z",
+      "tags": [
+        "Microlensing"
+      ]
+    },
+    {
+      "id": "6897e317d6a5",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The Discovery and Characterization of the Active Asteroid 311P/PANSTARRS (P/2013 P5)",
+      "summary": "We present the discovery of the active asteroid 311P/PANSTARRS by Pan-STARRS1 on 2013 August 15 and its characterization with IRTF, APO, Gemini North and South, and Keck in 2023-2025. All four discovery images show a tail at position angle $236^\\circ$. The next night we traced it about 70 arcsec southwest (60,000 km pr…",
+      "url": "https://arxiv.org/abs/2612.49143v1",
+      "publishedAt": "2026-12-30T18:57:15.000Z",
+      "tags": []
+    },
+    {
+      "id": "4b228a9071a5",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Predictions and Constraints for the First Roman Coronagraph Target Planets in Reflected-Light: Implications for Detections and Non-Detections",
+      "summary": "The Nancy Grace Roman Space Telescope Coronagraph Instrument aims to image the first mature giant exoplanets in reflected light. First semester operations include observations of the planets $ε$ Eri b, $\\upsilon$ And d, and 14 Her b, which have been confirmed with radial velocity but whose atmospheric compositions are…",
+      "url": "https://arxiv.org/abs/2612.49142v1",
+      "publishedAt": "2026-12-30T18:57:13.000Z",
+      "tags": []
+    },
+    {
+      "id": "ed12ec03d014",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "From Orbits to Observations: Predicting Planet Positions for Roman Coronagraph Reflected Light Imaging Using Gaia DR4 Astrometry",
+      "summary": "Planning reflected light imaging with the Coronagraph Instrument aboard the Nancy Grace Roman Space Telescope requires predicting when exoplanets will be bright enough to detect and within the instrument's working angles. Here we forecast Band 1 (575 nm, 10% bandwidth) observing opportunities for 14 radial velocity (RV…",
+      "url": "https://arxiv.org/abs/2612.49139v1",
+      "publishedAt": "2026-12-30T18:56:43.000Z",
+      "tags": []
+    },
+    {
+      "id": "751260417f45",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Twin Stars at 1.4 $M_\\odot$ from Medium-Dependent Diquark Pairing",
+      "summary": "The equation of state of dense matter remains a major uncertainty for the structure of neutron stars. We investigate the impact of a baryon chemical potential-dependent color-superconducting pairing gap on hybrid-star properties. Quark matter is described within the Alford--Braby--Paris--Reddy (ABPR) framework, while t…",
+      "url": "https://arxiv.org/abs/2612.49136v1",
+      "publishedAt": "2026-12-30T18:56:23.000Z",
+      "tags": []
+    },
+    {
+      "id": "101590df0e50",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "How much of the ultrahigh-energy cosmic-ray flux can come from nearby active galaxies?",
+      "summary": "We constrain the fraction of ultrahigh-energy cosmic rays that each of six active galaxies within 10 megaparsecs (Mpc) could contribute to the 2635 events recorded by the Pierre Auger Observatory at energies of 32 exaelectronvolts (EeV) and above. We use a graph neural network to compare the measured energies and arriv…",
+      "url": "https://arxiv.org/abs/2612.49128v1",
+      "publishedAt": "2026-12-30T18:54:14.000Z",
+      "tags": []
+    },
+    {
+      "id": "3f69888a0ab7",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Precision cosmological inference with the one-loop galaxy bispectrum in redshift space",
+      "summary": "We present the implementation and validation of the one-loop redshift-space galaxy bispectrum in PyBird. The model includes nonlinear galaxy bias, counterterms, stochastic contributions, and IR resummation, together with observational effects such as Alcock-Paczynski distortions, survey window convolution, and triangle…",
+      "url": "https://arxiv.org/abs/2612.49115v1",
+      "publishedAt": "2026-12-30T18:51:07.000Z",
+      "tags": []
+    },
+    {
+      "id": "aefba7ffe8ec",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Soft X-ray Spectra of the Supernova Remnant Cassiopeia A with the Micro-X Sounding Rocket",
+      "summary": "On August 21, 2022, the Micro-X sounding rocket made the first astrophysical observation with transition-edge sensor (TES) microcalorimeters in space, measuring a remnant-integrated 0.7--2.5 keV spectrum of the supernova remnant Cassiopeia A (Cas A). Micro-X carries a 128-pixel TES microcalorimeter array read out by ti…",
+      "url": "https://arxiv.org/abs/2612.49112v1",
+      "publishedAt": "2026-12-30T18:50:06.000Z",
+      "tags": []
+    },
+    {
+      "id": "2a7da5db33db",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "The GRAMS Project: A Next-Generation Mission for Gamma-Ray and Antimatter Studies",
+      "summary": "GRAMS (Gamma-Ray and AntiMatter Survey) is a NASA-supported mission designed to carry out both MeV gamma-ray observations and searches for indirect signatures of dark matter. Making use of cost-effective, scalable LArTPC (Liquid Argon Time Projection Chamber) technology, GRAMS can provide unprecedented sensitivity to g…",
+      "url": "https://arxiv.org/abs/2612.49089v1",
+      "publishedAt": "2026-12-30T18:43:42.000Z",
+      "tags": []
+    },
+    {
+      "id": "804779804183",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Impacts of the Eddington Ratio Distribution on High-Energy Neutrino and Gamma-Ray Emission from Coronae of Active Galactic Nuclei",
+      "summary": "The coronae of active galactic nuclei (AGNs), which dominate the cosmic X-ray background, have been considered as dominant sources of the all-sky astrophysical neutrino intensity in the 10-100 TeV range. The Eddington ratio is a key quantity characterizing black-hole accretion, and its distribution among AGNs contribut…",
+      "url": "https://arxiv.org/abs/2612.49088v1",
+      "publishedAt": "2026-12-30T18:43:34.000Z",
+      "tags": []
+    },
+    {
+      "id": "e98d343169b0",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Improving neutrino mass constraints with a compressed marked bispectrum",
+      "summary": "Massive neutrinos affect how small-scale clustering varies between overdense and underdense regions. The bispectrum of a marked matter field probes this dependence through the correlation between long-wavelength fluctuations and local small-scale power. Using the Quijote simulations at $z=0$, we show that adding the ma…",
+      "url": "https://arxiv.org/abs/2612.49082v1",
+      "publishedAt": "2026-12-30T18:41:19.000Z",
+      "tags": []
+    },
+    {
+      "id": "68435c02c419",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Supernova Constraints on Single and Double Scalar Production",
+      "summary": "We study how the trilinear coupling $g_{hφφ}$ modifies the supernova cooling bound on the mixing angle $θ$ between a light scalar $φ$ and the Standard Model Higgs boson $h$. Since the leading contributions from the incoming and outgoing nucleons cancel, we revisit the nonrelativistic expansion of the single-scalar brem…",
+      "url": "https://arxiv.org/abs/2612.49076v1",
+      "publishedAt": "2026-12-30T18:40:03.000Z",
+      "tags": []
+    },
+    {
+      "id": "c6cb2331a1cb",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Gravitational waves from phase transitions: what can simulations teach us?",
+      "summary": "These lecture notes are based on a four-day lecture series (originally titled \"Primordial sources of gravitational waves: what can simulations teach us?\") given by David J. Weir at the 56th Heidelberg Physics Graduate Days and written by Juan P. Garcés and Maya Hager. We first discuss how to determine the dynamics of p…",
+      "url": "https://arxiv.org/abs/2612.49064v1",
+      "publishedAt": "2026-12-30T18:36:46.000Z",
+      "tags": []
+    },
+    {
+      "id": "9c0c127978e3",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "A Laplace-Transform Formulation of Galaxy Dust Attenuation: Closed-Form Star-Dust Geometry Effects for Fast SED Modeling and Inference",
+      "summary": "The dust attenuation curve of a galaxy is determined by the extinction curve, the stellar age distribution, and the star-dust geometry. Here we propose a general formulation that calculates galaxy dust attenuation from these physical ingredients without radiative transfer simulations. Scattering is treated as an effect…",
+      "url": "https://arxiv.org/abs/2612.49034v1",
+      "publishedAt": "2026-12-30T18:22:38.000Z",
+      "tags": []
+    },
+    {
+      "id": "36d049aeedde",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Preliminary VERITAS Investigation of Energy-Dependent Morphology in the CTA 1 Pulsar Wind Nebula",
+      "summary": "In composite supernova remnant (SNR) systems, particle transport and escape are largely shaped by interactions between the pulsar wind nebula (PWN), the SNR shell, and the surrounding interstellar medium. CTA 1 is a ~14 kyr old composite SNR that is expanding into an inhomogeneous ambient medium and may be approaching…",
+      "url": "https://arxiv.org/abs/2612.49019v1",
+      "publishedAt": "2026-12-30T18:11:30.000Z",
+      "tags": []
+    },
+    {
+      "id": "4d465906f853",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Cosmological large-scale structure: field-level forward model",
+      "summary": "Mock catalogues and field-level inference both require a model of the tracer field given the initial conditions. We present a forward model of gravity, deterministic bias and stochastic bias for halo counts on a mesh, learned from $N$-body simulations at their own initial conditions by maximising the field-level likeli…",
+      "url": "https://arxiv.org/abs/2612.49017v1",
+      "publishedAt": "2026-12-30T18:10:41.000Z",
+      "tags": []
+    },
+    {
+      "id": "8644e9a2148d",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Testing False Positive Biosignature Scenarios with the Habitable Worlds Observatory",
+      "summary": "The search for life is one of the primary science cases for the Habitable Worlds Observatory. Important potential biosignatures include molecular oxygen (O$_2$) and its photochemical proxy ozone (O$_3$), which could signify the presence of a global biosphere powered by oxygenic photosynthesis, as is the case for Earth.…",
+      "url": "https://arxiv.org/abs/2612.48967v1",
+      "publishedAt": "2026-12-30T17:49:13.000Z",
+      "tags": []
+    },
+    {
+      "id": "d8a451dfda99",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "LightCurve-aware Atmospheric Retrieval (LiCAR) I. Test on JWST NIRSpec observations of WASP-39b",
+      "summary": "Usually, exoplanet atmospheric retrievals fit a transmission spectrum, which is reduced from the lightcurves channel by channel, with independent depth uncertainties. Such a reduction hides the effect of systematics shared between channels in James Webb Space Telescope data. We present LightCurve-aware Atmospheric Retr…",
+      "url": "https://arxiv.org/abs/2612.48964v1",
+      "publishedAt": "2026-12-30T17:48:11.000Z",
+      "tags": []
+    },
+    {
+      "id": "f3082ac0f0eb",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "An Archival ALMA Search for Narrowband Radio Signals from Stars within 40pc",
+      "summary": "We searched archival ALMA spectra of 83 stellar systems within 40pc for narrowband radio signals, including signals that drift in frequency as a transmitter on a planet would, and found none that we can attribute to a transmitter. The observations sample parts of ALMA Bands 3 - 10, between 90 and 875GHz. The brightest…",
+      "url": "https://arxiv.org/abs/2612.48962v1",
+      "publishedAt": "2026-12-30T17:47:32.000Z",
+      "tags": []
+    },
+    {
+      "id": "765f245fd692",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Dating Kerala Inscriptions with Kerala Astronomy: A Parahita Computation",
+      "summary": "Many historical records from Kerala mention dates in astronomical terms: the solar month and day, the weekday, the nakshatra, the tithi or the sign of Jupiter, often with an era year. The published dates sometimes differ by decades or even centuries. We use Parahita, a traditional system of Kerala astronomy, with our t…",
+      "url": "https://arxiv.org/abs/2612.48957v1",
+      "publishedAt": "2026-12-30T17:43:27.000Z",
+      "tags": []
+    },
+    {
+      "id": "ce40f257315e",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Water in Protoplanetary Disks with JWST-MIRI: Supersonic Velocities at $< 1$ au, Consistent with High Turbulence",
+      "summary": "Gas dynamics play a fundamental role in disk evolution and planet formation, and obtaining measurements in inner disks is today a priority. In this work, we show that water spectra observed with JWST-MIRI now provide the opportunity to measure line broadening from the local velocity dispersion, down to 1-$10\\%$ of MIRI…",
+      "url": "https://arxiv.org/abs/2612.48938v1",
+      "publishedAt": "2026-12-30T17:33:47.000Z",
+      "tags": []
+    },
+    {
+      "id": "bb529225d135",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Polarized Black Hole Movies with Tunable Temporal Accuracy",
+      "summary": "Strong lensing makes black hole images time-dependent: photons reaching the image together can leave the plasma at different times. Fast-light ray tracing assigns a single emission time to the image, discarding these delays, whereas slow light retains them but requires closely spaced snapshots. Brisk light, loads, for…",
+      "url": "https://arxiv.org/abs/2612.48934v1",
+      "publishedAt": "2026-12-30T17:32:39.000Z",
+      "tags": []
+    },
+    {
+      "id": "a3a44d1b1321",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "PTA-informed predictions of new physics at higher frequencies",
+      "summary": "We show how using prior distributions informed by pulsar timing array datasets enables more accurate reconstructions of gravitational-wave backgrounds (GWBs) produced by new physics sources at higher frequencies. Informed priors allow us to break degeneracies in the reconstructed parameter-space, so long as the injecte…",
+      "url": "https://arxiv.org/abs/2612.48853v1",
+      "publishedAt": "2026-12-30T16:54:14.000Z",
+      "tags": []
+    },
+    {
+      "id": "ff8b1aee72b4",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "A Computational Free Lunch: Profiling Linear Nuisance Terms in Transit Fits",
+      "summary": "The astrophysical model of one or more exoplanet transits can be typically handled with a modest set of parameters (~O[10]), and thus its dimensionality rarely represents a major computational concern in Bayesian inference. However, instrumental and stellar signals are often mixed with that of the transit, potentially…",
+      "url": "https://arxiv.org/abs/2612.48796v1",
+      "publishedAt": "2026-12-30T16:33:52.000Z",
+      "tags": []
+    },
+    {
+      "id": "21d35c8041a9",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "Heuristics Written by Language Models Rival Foundation Models for Galaxy Morphology",
+      "summary": "Learned features replaced hand-built features of galaxy morphology, most recently in foundation models. The two were rarely compared with few labels. Features designed for galaxies were written by hand, so classifiers used few of them. Language-model agents designed a classifier without neural networks. It reads 256 fe…",
+      "url": "https://arxiv.org/abs/2612.48790v1",
+      "publishedAt": "2026-12-30T16:29:50.000Z",
+      "tags": []
+    },
+    {
+      "id": "92322f7127b2",
+      "agency": "arxiv",
+      "source": "arXiv astro-ph (new submissions)",
+      "title": "White dwarf pollution in open clusters: Comet injection driven by cluster tides in the Hyades",
+      "summary": "Between a quarter and a half of white dwarfs (WDs) are polluted by metals, yet the mechanisms that deliver this material remain debated. External channels, such as Galactic tides and stellar flybys, have so far been evaluated only for field stars, neglecting the denser, kinematically colder open clusters in which many…",
+      "url": "https://arxiv.org/abs/2612.48788v1",
+      "publishedAt": "2026-12-30T16:28:00.000Z",
+      "tags": []
     },
     {
       "id": "9aa02e940946",
